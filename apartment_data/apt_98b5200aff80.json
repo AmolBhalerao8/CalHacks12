@@ -1,0 +1,21 @@
+{
+  "apartment_id": "apt_98b5200aff80",
+  "address": "1842-1844 Arcadian Ave, Chico, CA 95926",
+  "price": "$1,425/month",
+  "listing_url": "https://www.apartments.com/1842-1844-arcadian-ave-chico-ca/mw4rw4j/",
+  "scraped_at": "2025-10-26T15:38:18.868Z",
+  "html_file": "apt_98b5200aff80.html",
+  "html_size_bytes": 209269,
+  "details": {},
+  "amenities": [],
+  "utilities": {},
+  "contact": {},
+  "pet_policy": null,
+  "parking": null,
+  "coordinates": {
+    "lat": 39.738094,
+    "lon": -121.850074,
+    "place_name": "Arcadian Avenue, Chico, California 95926, United States",
+    "geocoded_at": "2025-10-26T16:01:57.422Z"
+  }
+}

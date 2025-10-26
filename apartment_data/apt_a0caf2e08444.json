@@ -1,0 +1,15 @@
+{
+  "apartment_id": "apt_a0caf2e08444",
+  "address": "5110 Telegraph Ave, Oakland, CA 94609",
+  "price": "$2,180 - $7,931/month",
+  "listing_url": "https://www.apartments.com/the-logan-oakland-ca/hpjj7b3/",
+  "scraped_at": "2025-10-26T04:21:57.868Z",
+  "html_file": "apt_a0caf2e08444.html",
+  "html_size_bytes": 686816,
+  "coordinates": {
+    "lat": 37.837489,
+    "lon": -122.261978,
+    "place_name": "5110 Telegraph Avenue, Oakland, California 94609, United States",
+    "geocoded_at": "2025-10-26T12:12:25.327Z"
+  }
+}

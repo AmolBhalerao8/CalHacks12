@@ -1,0 +1,21 @@
+{
+  "apartment_id": "apt_14ac844fe46e",
+  "address": "706 West Sacramento, Chico, CA 95926, USA",
+  "price": "$1095/month",
+  "listing_url": "https://www.rentcollegepads.com/city/chico-ca/listings/706-west-sacramento-49198",
+  "scraped_at": "2025-10-26T15:38:21.653Z",
+  "html_file": "apt_14ac844fe46e.html",
+  "html_size_bytes": 181606,
+  "details": {},
+  "amenities": [],
+  "utilities": {},
+  "contact": {},
+  "pet_policy": null,
+  "parking": null,
+  "coordinates": {
+    "lat": 39.732896,
+    "lon": -121.854671,
+    "place_name": "706 West Sacramento Avenue, Chico, California 95926, United States",
+    "geocoded_at": "2025-10-26T16:02:07.130Z"
+  }
+}

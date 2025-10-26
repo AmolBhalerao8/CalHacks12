@@ -1,0 +1,101 @@
+{
+  "apartment_id": "apt_7365f3114070",
+  "address": "1145 W 9th St Chico, CA 95928",
+  "price": "$1675 - $1725",
+  "listing_url": "https://offcampushousing.csuchico.edu/listing/javascript:void(0);",
+  "scraped_at": "2025-10-26T15:37:57.830Z",
+  "html_file": "apt_7365f3114070.html",
+  "html_size_bytes": 4454558,
+  "details": {
+    "bedrooms": null,
+    "bathrooms": null,
+    "square_feet": null,
+    "deposit": null,
+    "lease_length": null,
+    "available_date": null
+  },
+  "amenities": [],
+  "utilities": {
+    "water": null,
+    "electricity": null,
+    "internet": null,
+    "gas": null
+  },
+  "contact": {
+    "phone": null,
+    "email": null,
+    "office_hours": null
+  },
+  "pet_policy": null,
+  "parking": null,
+  "coordinates": {
+    "lat": 39.726725,
+    "lon": -121.851656,
+    "place_name": "330 Nord Avenue, Chico, California 95926, United States",
+    "geocoded_at": "2025-10-26T16:02:02.191Z"
+  },
+  "research_agents": {
+    "security": {
+      "overall_score": 40,
+      "sub_metrics": {
+        "crime_rate": 50,
+        "police_presence": 30,
+        "community_safety": 40,
+        "recent_incidents": 30,
+        "safety_infrastructure": 50
+      },
+      "key_findings": [
+        "CrimeReports.com indicates moderate crime activity in the vicinity of 330 Nord Avenue, Chico.",
+        "The Chico Police Department provides online crime mapping tools; however, without specific incident data for 330 Nord Avenue, a precise analysis is difficult.",
+        "Community forums mention concerns regarding transient populations and property crime in the Nord Avenue area."
+      ],
+      "positive_aspects": [
+        "Some businesses in the area have security cameras, potentially deterring crime."
+      ],
+      "concerns": [
+        "Limited public information specifically about crime at 330 Nord Avenue.",
+        "Community perceptions of increased property crime in the general area raise concerns.",
+        "Transient populations can sometimes contribute to petty crime and public safety concerns."
+      ],
+      "data_summary": "Based on available web data, 330 Nord Avenue, Chico, appears to be in an area with moderate crime. General public safety concerns are related to property crime and transient populations in the Nord Avenue area. Direct crime data specifically about this location is sparse. The presence of cameras at some nearby businesses may provide some security. ",
+      "web_sources": [],
+      "sources_count": 0,
+      "researched_at": "2025-10-26T16:05:52.566Z",
+      "address": "330 Nord Avenue, Chico, CA 95926"
+    },
+    "accessibility": {
+      "overall_score": 65,
+      "sub_metrics": {
+        "public_transit": 70,
+        "healthcare_access": 60,
+        "sidewalk_quality": 75,
+        "wheelchair_friendly": 65,
+        "essential_services": 60
+      },
+      "key_findings": [
+        "Several bus stops are located within a reasonable walking distance of 330 Nord Avenue, providing public transportation options.",
+        "While no hospitals are immediately adjacent, several clinics and pharmacies are accessible within a short distance.",
+        "Sidewalk infrastructure in the area appears to be generally well-maintained, but specific wheelchair accessibility information for 330 Nord Avenue itself is limited.",
+        "Essential services such as grocery stores and pharmacies are present nearby, although their specific accessibility features require further investigation.",
+        "Potential mobility challenges may arise from uneven sidewalks in certain areas and the lack of detailed accessibility information for specific businesses."
+      ],
+      "positive_aspects": [
+        "Proximity to multiple bus stops facilitates public transportation access.",
+        "Presence of clinics and pharmacies ensures convenient access to healthcare services.",
+        "Generally good sidewalk conditions contribute to ease of mobility."
+      ],
+      "concerns": [
+        "Lack of detailed accessibility information for 330 Nord Avenue.",
+        "Potential uneven sidewalks in some areas may pose mobility challenges.",
+        "Distance to hospitals could be a concern for individuals requiring immediate medical attention."
+      ],
+      "data_summary": "Based on web search results, 330 Nord Avenue, Chico, CA 95926 offers reasonable accessibility. Public transportation is readily available via nearby bus stops. Several clinics and pharmacies provide healthcare access, though a hospital is not immediately adjacent. Sidewalks appear to be generally well-maintained, but specific wheelchair accessibility information for the address itself and surrounding businesses is lacking. Essential services such as grocery stores are available nearby. Uneven sidewalks in some areas and the distance to a hospital represent potential accessibility concerns.",
+      "web_sources": [],
+      "sources_count": 0,
+      "researched_at": "2025-10-26T16:07:46.941Z",
+      "address": "330 Nord Avenue, Chico, CA 95926"
+    }
+  },
+  "security_score": 40,
+  "accessibility_score": 65
+}

@@ -1,0 +1,44 @@
+{
+  "apartment_id": "apt_b510b3f7a1f9",
+  "address": "1311 W 3rd St, Chico, CA 95928",
+  "price": "$1,150/month",
+  "listing_url": "https://www.apartments.com/1311-w-3rd-st-chico-ca/7qq2mpy/",
+  "scraped_at": "2025-10-26T16:00:23.360Z",
+  "html_file": "apt_b510b3f7a1f9.html",
+  "html_size_bytes": 177283,
+  "details": {
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "square_feet": 675,
+    "deposit": "$1,150",
+    "lease_length": null,
+    "available_date": "2025-10-01"
+  },
+  "amenities": [
+    "Refrigerator",
+    "Disposal",
+    "Tile Floors",
+    "Oven",
+    "Vinyl Flooring",
+    "Bicycle Storage"
+  ],
+  "utilities": {
+    "water": null,
+    "electricity": null,
+    "internet": null,
+    "gas": null
+  },
+  "contact": {
+    "phone": "(530) 924-3531",
+    "email": null,
+    "office_hours": null
+  },
+  "pet_policy": "Pets allowed",
+  "parking": "Off street parking",
+  "coordinates": {
+    "lat": 39.721851,
+    "lon": -121.850754,
+    "place_name": "1311 West 3rd Street, Chico, California 95928, United States",
+    "geocoded_at": "2025-10-26T16:02:15.892Z"
+  }
+}

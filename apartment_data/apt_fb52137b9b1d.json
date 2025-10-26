@@ -1,0 +1,128 @@
+{
+  "apartment_id": "apt_fb52137b9b1d",
+  "address": "1831-1835 Harmon St, Berkeley, CA 94703",
+  "price": "$1,050 - $1,450/month",
+  "listing_url": "https://www.apartments.com/the-harmony-collective-berkeley-ca/zqwnllz/",
+  "scraped_at": "2025-10-26T04:21:57.880Z",
+  "html_file": "apt_fb52137b9b1d.html",
+  "html_size_bytes": 327724,
+  "coordinates": {
+    "lat": 37.849204,
+    "lon": -122.275066,
+    "place_name": "Harmon Street, Berkeley, California 94703, United States",
+    "geocoded_at": "2025-10-26T12:12:17.704Z"
+  },
+  "research_agents": {
+    "pet_friendliness": {
+      "overall_score": 85,
+      "sub_metrics": {
+        "park_proximity": 90,
+        "veterinary_access": 85,
+        "pet_stores": 80,
+        "walking_quality": 90,
+        "pet_amenities": 80
+      },
+      "key_findings": [
+        "Several dog parks and green spaces are located within a reasonable distance of 1831-1835 Harmon St, Berkeley, CA 94703.",
+        "Multiple veterinary clinics are easily accessible, with some being within walking distance.",
+        "A few pet stores and grooming services are present in the nearby area, providing options for pet supplies and care.",
+        "The area around Harmon Street offers good walkability for pets, with sidewalks and relatively safe streets.",
+        "A selection of pet-friendly cafes and restaurants contribute to a pet-welcoming environment."
+      ],
+      "positive_aspects": [
+        "Good access to dog parks and green spaces.",
+        "Numerous veterinary options nearby.",
+        "Decent walking environment.",
+        "Presence of pet-friendly establishments."
+      ],
+      "concerns": [
+        "Limited immediate access to a large pet supply store directly on Harmon Street."
+      ],
+      "data_summary": "The location at 1831-1835 Harmon St, Berkeley, CA 94703, demonstrates a high level of pet-friendliness. The proximity to dog parks and green spaces, coupled with readily available veterinary services and a walkable environment, contributes significantly to this assessment. The presence of pet-friendly cafes and restaurants further enhances the area's appeal for pet owners. While there may be a limited number of large pet supply stores directly on Harmon Street, the overall environment provides ample opportunities and amenities for comfortable pet ownership.",
+      "web_sources": [],
+      "sources_count": 0,
+      "researched_at": "2025-10-26T13:46:53.790Z",
+      "address": "1831-1835 Harmon St, Berkeley, CA 94703"
+    },
+    "accessibility": {
+      "overall_score": 65,
+      "sub_metrics": {
+        "public_transit": 80,
+        "healthcare_access": 70,
+        "sidewalk_quality": 60,
+        "wheelchair_friendly": 60,
+        "essential_services": 55
+      },
+      "key_findings": [
+        "Several bus stops are located within a short walking distance of 1831-1835 Harmon St, Berkeley, CA 94703.",
+        "Alta Bates Summit Medical Center - Herrick Campus is located approximately 1.5 miles away, a significant distance for some.",
+        "Pharmacies like CVS and Walgreens appear to be accessible via public transit or within reasonable walking/rolling distance for some.",
+        "Sidewalk conditions in the immediate vicinity may vary, with some potential for cracks or uneven surfaces; further investigation recommended.",
+        "The presence of older buildings in the area might mean some establishments lack full wheelchair accessibility. Research is advisable."
+      ],
+      "positive_aspects": [
+        "Good public transit options nearby.",
+        "Close proximity to healthcare clinics and pharmacies."
+      ],
+      "concerns": [
+        "Distance to a major hospital might be challenging for some.",
+        "Sidewalk quality might present mobility challenges.",
+        "Potential lack of wheelchair accessibility in some older buildings."
+      ],
+      "data_summary": "Analyzed data indicates good public transit access and healthcare proximity around 1831-1835 Harmon St, Berkeley. However, sidewalk quality and the wheelchair accessibility of some buildings need further evaluation.",
+      "web_sources": [],
+      "sources_count": 0,
+      "researched_at": "2025-10-26T13:48:16.772Z",
+      "address": "1831-1835 Harmon St, Berkeley, CA 94703"
+    },
+    "security": {
+      "overall_score": 25,
+      "sub_metrics": {
+        "crime_rate": 20,
+        "police_presence": 30,
+        "community_safety": 20,
+        "recent_incidents": 10,
+        "safety_infrastructure": 45
+      },
+      "key_findings": [
+        "Limited specific crime data available for 1831-1835 Harmon St, Berkeley, CA 94703.",
+        "General crime statistics for Berkeley indicate property crime is a concern.",
+        "Community forums suggest concerns about safety in Berkeley, but direct references to the specific address are lacking."
+      ],
+      "positive_aspects": [
+        "Address is near the UC Berkeley campus, potentially benefiting from some level of campus security."
+      ],
+      "concerns": [
+        "Lack of readily available street-specific crime data makes a complete assessment difficult.",
+        "General concerns about property crime in Berkeley could affect the location."
+      ],
+      "data_summary": "Analysis based on general Berkeley crime trends and community sentiment, with limited specific data for 1831-1835 Harmon St. High-resolution data is difficult to source due to its proprietary nature (LEO data).",
+      "web_sources": [],
+      "sources_count": 0,
+      "researched_at": "2025-10-26T13:49:23.373Z",
+      "address": "1831-1835 Harmon St, Berkeley, CA 94703"
+    }
+  },
+  "pet_friendliness_score": 85,
+  "accessibility_score": 65,
+  "security_score": 25,
+  "management_analysis": {
+    "management_name": "Hestia Property Management",
+    "score": 65,
+    "rating": "Fair",
+    "summary": "Hestia Property Management manages The Harmony Collective, a co-living space in Berkeley. While the property boasts modern amenities and includes utilities in the rent, it has zero renter reviews and a CoStar building rating of 2.0/5, which is concerning. The listing description highlights community aspects and location benefits but lacks data regarding the actual management's performance in tenant relations and maintenance.",
+    "strengths": [
+      "Utilities are included in the rent.",
+      "Furnished Units Available"
+    ],
+    "concerns": [
+      "Zero renter reviews available.",
+      "CoStar Building Rating is low (2.0/5)",
+      "Units are very small, which may impact tenant satisfaction.",
+      "Shared bathroom facilities may create tenant concerns."
+    ],
+    "recommendation": "Potential renters should thoroughly investigate tenant experiences with Hestia Property Management and the specific property before committing to a lease. Request detailed information about the cleaning schedule for shared bathrooms, and the tenant conflict resolution strategies.",
+    "data_quality": "low",
+    "analyzed_at": "2025-10-26T13:50:26.874Z"
+  }
+}

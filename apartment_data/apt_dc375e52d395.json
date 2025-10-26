@@ -1,0 +1,21 @@
+{
+  "apartment_id": "apt_dc375e52d395",
+  "address": "632 W 2nd Ave, Chico, CA 95926",
+  "price": "$1,550/month",
+  "listing_url": "https://www.apartments.com/la-vista-apartments-chico-ca/30v0xne/",
+  "scraped_at": "2025-10-26T15:38:15.788Z",
+  "html_file": "apt_dc375e52d395.html",
+  "html_size_bytes": 248229,
+  "details": {},
+  "amenities": [],
+  "utilities": {},
+  "contact": {},
+  "pet_policy": null,
+  "parking": null,
+  "coordinates": {
+    "lat": 39.736037,
+    "lon": -121.855865,
+    "place_name": "632 West 2nd Avenue, Chico, California 95926, United States",
+    "geocoded_at": "2025-10-26T16:01:47.151Z"
+  }
+}

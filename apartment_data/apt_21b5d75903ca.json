@@ -1,0 +1,15 @@
+{
+  "apartment_id": "apt_21b5d75903ca",
+  "address": "4700 Telegraph Ave, Oakland, CA 94609",
+  "price": "$2,970 - $4,061/month",
+  "listing_url": "https://www.apartments.com/47hundred-oakland-ca/nc199cq/",
+  "scraped_at": "2025-10-26T04:21:57.928Z",
+  "html_file": "apt_21b5d75903ca.html",
+  "html_size_bytes": 533625,
+  "coordinates": {
+    "lat": 37.834321,
+    "lon": -122.262689,
+    "place_name": "4700 Telegraph Avenue, Oakland, California 94609, United States",
+    "geocoded_at": "2025-10-26T12:12:20.659Z"
+  }
+}

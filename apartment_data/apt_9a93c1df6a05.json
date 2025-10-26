@@ -1,0 +1,15 @@
+{
+  "apartment_id": "apt_9a93c1df6a05",
+  "address": "2020 4th St, Berkeley, CA 94710",
+  "price": "$2,405 - $3,412/month",
+  "listing_url": "https://www.apartments.com/fourth-and-u-berkeley-ca/yly535s/",
+  "scraped_at": "2025-10-26T04:21:57.871Z",
+  "html_file": "apt_9a93c1df6a05.html",
+  "html_size_bytes": 390236,
+  "coordinates": {
+    "lat": 37.867059,
+    "lon": -122.299959,
+    "place_name": "2020 Fourth Street, Berkeley, California 94710, United States",
+    "geocoded_at": "2025-10-26T12:12:25.905Z"
+  }
+}

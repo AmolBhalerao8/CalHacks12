@@ -1,0 +1,61 @@
+{
+  "apartment_id": "apt_3387b3b4343f",
+  "address": "1431-1435 Warner St, Chico, CA 95926",
+  "price": "$1,200 - $1,300/month",
+  "listing_url": "https://www.apartments.com/the-grand-complex-chico-ca/s1mksy7/",
+  "scraped_at": "2025-10-26T15:38:06.795Z",
+  "html_file": "apt_3387b3b4343f.html",
+  "html_size_bytes": 264079,
+  "details": {
+    "bedrooms": null,
+    "bathrooms": null,
+    "square_feet": null,
+    "deposit": null,
+    "lease_length": "12 months",
+    "available_date": null
+  },
+  "amenities": [
+    "Laundry Facilities",
+    "Maintenance on site",
+    "Basketball Court",
+    "Grill Area",
+    "Pet Friendly",
+    "On-site Laundry",
+    "High Speed Internet Access",
+    "Air Conditioning",
+    "Heating",
+    "Ceiling Fans",
+    "Smoke Free",
+    "Tub/Shower",
+    "Disposal",
+    "Stainless Steel Appliances",
+    "Kitchen",
+    "Range",
+    "Refrigerator",
+    "Freezer",
+    "Hardwood Floors",
+    "Carpet",
+    "Vinyl Flooring",
+    "Dining Room",
+    "Large Bedrooms"
+  ],
+  "utilities": {
+    "water": null,
+    "electricity": null,
+    "internet": null,
+    "gas": null
+  },
+  "contact": {
+    "phone": "(530) 767-4155",
+    "email": null,
+    "office_hours": "Monday - Friday, By Appointment\nSaturday & Sunday, Closed"
+  },
+  "pet_policy": "Pets allowed",
+  "parking": "Surface Lot",
+  "coordinates": {
+    "lat": 39.734139,
+    "lon": -121.852468,
+    "place_name": "Warner Street, Chico, California 95926, United States",
+    "geocoded_at": "2025-10-26T16:01:38.105Z"
+  }
+}

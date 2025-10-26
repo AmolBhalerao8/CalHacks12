@@ -1,0 +1,44 @@
+{
+  "apartment_id": "apt_4571b050d5ad",
+  "address": "1317 Locust St Unit C, Chico, CA 95928",
+  "price": "$1,125/month",
+  "listing_url": "https://www.apartments.com/1317-locust-st-chico-ca-unit-c/cwt35mg/",
+  "scraped_at": "2025-10-26T16:00:26.531Z",
+  "html_file": "apt_4571b050d5ad.html",
+  "html_size_bytes": 164180,
+  "details": {
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "square_feet": 528,
+    "deposit": "$1,125",
+    "lease_length": null,
+    "available_date": "2025-10-24"
+  },
+  "amenities": [
+    "Washer/Dryer",
+    "Dishwasher",
+    "Hardwood Floors",
+    "Microwave",
+    "Fenced Lot",
+    "Lawn"
+  ],
+  "utilities": {
+    "water": "included",
+    "electricity": null,
+    "internet": null,
+    "gas": null
+  },
+  "contact": {
+    "phone": "(530) 767-3728",
+    "email": null,
+    "office_hours": null
+  },
+  "pet_policy": "Pets allowed",
+  "parking": null,
+  "coordinates": {
+    "lat": 39.723885,
+    "lon": -121.828855,
+    "place_name": "1317 Locust Street, Chico, California 95928, United States",
+    "geocoded_at": "2025-10-26T16:02:17.319Z"
+  }
+}

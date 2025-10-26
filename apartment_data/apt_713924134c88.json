@@ -1,0 +1,83 @@
+{
+  "apartment_id": "apt_713924134c88",
+  "address": "632 Cedar St, Chico, CA 95928",
+  "price": "$825/month",
+  "listing_url": "https://www.apartments.com/0632-the-boardwalk-townhomes-chico-ca/51m414m/",
+  "scraped_at": "2025-10-26T15:38:15.145Z",
+  "html_file": "apt_713924134c88.html",
+  "html_size_bytes": 240883,
+  "details": {},
+  "amenities": [],
+  "utilities": {},
+  "contact": {},
+  "pet_policy": null,
+  "parking": null,
+  "coordinates": {
+    "lat": 39.721409,
+    "lon": -121.845481,
+    "place_name": "632 Cedar Street, Chico, California 95928, United States",
+    "geocoded_at": "2025-10-26T16:01:45.107Z"
+  },
+  "research_agents": {
+    "security": {
+      "overall_score": 35,
+      "sub_metrics": {
+        "crime_rate": 40,
+        "police_presence": 30,
+        "community_safety": 30,
+        "recent_incidents": 30,
+        "safety_infrastructure": 45
+      },
+      "key_findings": [
+        "Limited recent and specific crime data available for 632 Cedar St, Chico, CA 95928 directly.",
+        "General crime statistics for Chico suggest property crimes are a concern, but specific incidents at the target address are unclear.",
+        "Community forums suggest some safety concerns exist in Chico, but lacked specific discussion of 632 Cedar St."
+      ],
+      "positive_aspects": [
+        "No immediate high-profile crime events were found specifically linked to the target address."
+      ],
+      "concerns": [
+        "Lack of readily available street-specific crime data makes it difficult to assess risk accurately.",
+        "General property crime trends in Chico may extend to the target area."
+      ],
+      "data_summary": "Searches for crime reports, safety news, police statistics, and community discussions related to 632 Cedar St, Chico, CA 95928 yielded limited direct information. General information for Chico indicated property crime concerns, but no specific incidents were found at the target address. Community forums alluded to general safety concerns in the area, but did not provide street-specific details.",
+      "web_sources": [],
+      "sources_count": 0,
+      "researched_at": "2025-10-26T16:05:19.484Z",
+      "address": "632 Cedar St, Chico, CA 95928"
+    },
+    "accessibility": {
+      "overall_score": 65,
+      "sub_metrics": {
+        "public_transit": 70,
+        "healthcare_access": 60,
+        "sidewalk_quality": 75,
+        "wheelchair_friendly": 65,
+        "essential_services": 60
+      },
+      "key_findings": [
+        "Multiple bus stops are located within a reasonable walking distance (less than 0.5 miles) of 632 Cedar St.",
+        "Several pharmacies and a few clinics are within walking distance, providing relatively good access to essential healthcare services.",
+        "Sidewalk conditions in the immediate vicinity are reported to be generally good, but some areas might lack curb cuts or have minor obstructions.",
+        "Wheelchair accessibility information for the specific address 632 Cedar St. is limited, requiring further investigation of the building itself.",
+        "Grocery store access is somewhat limited, requiring either reliance on public transit or a slightly longer walk."
+      ],
+      "positive_aspects": [
+        "Good public transit options are available.",
+        "Pharmacies are readily accessible."
+      ],
+      "concerns": [
+        "Limited information on wheelchair accessibility of the building itself.",
+        "Grocery store access could be improved.",
+        "Potential sidewalk obstructions or lack of curb cuts in some areas."
+      ],
+      "data_summary": "Analysis based on web search results regarding public transit, healthcare, sidewalk conditions, and essential services near 632 Cedar St, Chico, CA 95928.",
+      "web_sources": [],
+      "sources_count": 0,
+      "researched_at": "2025-10-26T16:07:02.966Z",
+      "address": "632 Cedar St, Chico, CA 95928"
+    }
+  },
+  "security_score": 35,
+  "accessibility_score": 65
+}

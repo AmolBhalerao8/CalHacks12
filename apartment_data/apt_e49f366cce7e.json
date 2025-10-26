@@ -1,0 +1,21 @@
+{
+  "apartment_id": "apt_e49f366cce7e",
+  "address": "931-939 W East Ave, Chico, CA 95926",
+  "price": "$1,045 - $1,500/month",
+  "listing_url": "https://www.apartments.com/compass-point-apartments-chico-ca/xyje5tm/",
+  "scraped_at": "2025-10-26T15:38:17.229Z",
+  "html_file": "apt_e49f366cce7e.html",
+  "html_size_bytes": 249934,
+  "details": {},
+  "amenities": [],
+  "utilities": {},
+  "contact": {},
+  "pet_policy": null,
+  "parking": null,
+  "coordinates": {
+    "lat": 39.75006,
+    "lon": -121.872529,
+    "place_name": "West East Avenue, Chico, California 95926, United States",
+    "geocoded_at": "2025-10-26T16:01:51.906Z"
+  }
+}

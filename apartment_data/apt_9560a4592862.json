@@ -1,0 +1,21 @@
+{
+  "apartment_id": "apt_9560a4592862",
+  "address": "1401 Oakdale St, Chico, CA 95928",
+  "price": "$1,750/month",
+  "listing_url": "https://www.apartments.com/courtyard-at-oakdale-chico-ca/6yre7br/",
+  "scraped_at": "2025-10-26T15:38:16.189Z",
+  "html_file": "apt_9560a4592862.html",
+  "html_size_bytes": 257163,
+  "details": {},
+  "amenities": [],
+  "utilities": {},
+  "contact": {},
+  "pet_policy": null,
+  "parking": null,
+  "coordinates": {
+    "lat": 39.721801,
+    "lon": -121.829455,
+    "place_name": "1401 Oakdale Street, Chico, California 95928, United States",
+    "geocoded_at": "2025-10-26T16:01:48.510Z"
+  }
+}

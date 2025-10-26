@@ -1,0 +1,21 @@
+{
+  "apartment_id": "apt_4495cf54e32b",
+  "address": "330 Nord Avenue, Chico, CA 95926",
+  "price": "N/A",
+  "listing_url": "https://www.rentcollegepads.com/city/chico-ca/listings/campus-walk-47575",
+  "scraped_at": "2025-10-26T15:38:20.270Z",
+  "html_file": "apt_4495cf54e32b.html",
+  "html_size_bytes": 224466,
+  "details": {},
+  "amenities": [],
+  "utilities": {},
+  "contact": {},
+  "pet_policy": null,
+  "parking": null,
+  "coordinates": {
+    "lat": 39.726725,
+    "lon": -121.851656,
+    "place_name": "330 Nord Avenue, Chico, California 95926, United States",
+    "geocoded_at": "2025-10-26T16:02:02.761Z"
+  }
+}

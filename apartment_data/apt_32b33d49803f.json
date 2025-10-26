@@ -1,0 +1,46 @@
+{
+  "apartment_id": "apt_32b33d49803f",
+  "address": "Panoramic Northside | 1752 Shattuck Ave #502, Berkeley, CA 94709",
+  "price": "$1,500 - $8,250/mo",
+  "listing_url": "https://www.trulia.com/building/panoramic-northside-1752-shattuck-ave-berkeley-ca-94709-2083977792",
+  "scraped_at": "2025-10-26T04:30:28.671Z",
+  "html_file": "apt_32b33d49803f.html",
+  "html_size_bytes": 429538,
+  "details": {
+    "bedrooms": null,
+    "bathrooms": null,
+    "square_feet": null,
+    "deposit": null,
+    "lease_length": null,
+    "available_date": null
+  },
+  "amenities": [
+    "Garden",
+    "Dishwasher",
+    "Disposal",
+    "Microwave",
+    "Refrigerator",
+    "Ceiling Fan",
+    "Secure Bike And Scooter Storage",
+    "Heated Towel Racks"
+  ],
+  "utilities": {
+    "water": null,
+    "electricity": null,
+    "internet": null,
+    "gas": null
+  },
+  "contact": {
+    "phone": "(510) 288-3352",
+    "email": null,
+    "office_hours": null
+  },
+  "pet_policy": "Pets allowed",
+  "parking": "Contact Manager",
+  "coordinates": {
+    "lat": 37.87542,
+    "lon": -122.269085,
+    "place_name": "1752 Shattuck Avenue, Berkeley, California 94709, United States",
+    "geocoded_at": "2025-10-26T12:12:28.850Z"
+  }
+}

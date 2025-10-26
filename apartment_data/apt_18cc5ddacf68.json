@@ -1,0 +1,15 @@
+{
+  "apartment_id": "apt_18cc5ddacf68",
+  "address": "2555 College Ave, Berkeley, CA 94704",
+  "price": "$1,475 - $8,000/month",
+  "listing_url": "https://www.apartments.com/special-promo-private-bed-near-uc-berkeley-berkeley-ca/bnec8gb/",
+  "scraped_at": "2025-10-26T04:21:57.951Z",
+  "html_file": "apt_18cc5ddacf68.html",
+  "html_size_bytes": 313104,
+  "coordinates": {
+    "lat": 37.86413,
+    "lon": -122.253558,
+    "place_name": "2555 College Avenue, Berkeley, California 94704, United States",
+    "geocoded_at": "2025-10-26T12:12:22.418Z"
+  }
+}

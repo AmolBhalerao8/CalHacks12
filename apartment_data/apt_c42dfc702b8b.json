@@ -1,0 +1,100 @@
+{
+  "apartment_id": "apt_c42dfc702b8b",
+  "address": "2587-2589 Telegraph Ave, Berkeley, CA 94704",
+  "price": "$979 - $1,659/month",
+  "listing_url": "https://www.apartments.com/pique-berkeley-berkeley-ca/cbqbsce/",
+  "scraped_at": "2025-10-26T04:21:57.900Z",
+  "html_file": "apt_c42dfc702b8b.html",
+  "html_size_bytes": 553429,
+  "details": {
+    "bedrooms": "4 - 6 bd",
+    "bathrooms": "4 - 6 ba",
+    "square_feet": null,
+    "deposit": null,
+    "lease_length": null,
+    "available_date": null
+  },
+  "amenities": [],
+  "utilities": {
+    "water": null,
+    "electricity": null,
+    "internet": null,
+    "gas": null
+  },
+  "contact": {
+    "phone": "(510) 800-9611",
+    "email": null,
+    "office_hours": "Monday - Friday, 10am - 6pm\nSaturday, 10am - 5pm\nSunday, 12pm - 5pm"
+  },
+  "pet_policy": null,
+  "parking": null,
+  "coordinates": {
+    "lat": 37.868706,
+    "lon": -122.259186,
+    "place_name": "Telegraph Avenue, Berkeley, California, United States",
+    "geocoded_at": "2025-10-26T12:12:13.576Z"
+  },
+  "research_agents": {
+    "security": {
+      "overall_score": 35,
+      "sub_metrics": {
+        "crime_rate": 40,
+        "police_presence": 30,
+        "community_safety": 30,
+        "recent_incidents": 25,
+        "safety_infrastructure": 50
+      },
+      "key_findings": [
+        "Limited real-time crime data available for the specific address 2587-2589 Telegraph Ave, Berkeley, CA 94704.",
+        "General crime statistics for Berkeley suggest property crime and petty theft are common.",
+        "Community forums mention concerns about safety on Telegraph Avenue, particularly at night, due to homelessness and drug use."
+      ],
+      "positive_aspects": [
+        "Telegraph Avenue benefits from some level of foot traffic which can deter crime."
+      ],
+      "concerns": [
+        "Lack of specific real-time crime data makes it difficult to assess the immediate safety situation.",
+        "Community feedback highlights concerns about safety issues related to homelessness and drug use on Telegraph Avenue."
+      ],
+      "data_summary": "Analysis based on limited web search results and community feedback indicates potential safety concerns on Telegraph Avenue, Berkeley, particularly those related to property crime and issues associated with homelessness and drug use. Specific, verifiable crime statistics for the exact address are not readily available.",
+      "web_sources": [],
+      "sources_count": 0,
+      "researched_at": "2025-10-26T13:28:53.732Z",
+      "address": "2587-2589 Telegraph Ave, Berkeley, CA 94704"
+    },
+    "accessibility": {
+      "overall_score": 70,
+      "sub_metrics": {
+        "public_transit": 90,
+        "healthcare_access": 75,
+        "sidewalk_quality": 60,
+        "wheelchair_friendly": 70,
+        "essential_services": 80
+      },
+      "key_findings": [
+        "Multiple bus stops are located within a short walk of 2587-2589 Telegraph Ave, providing excellent public transit access.",
+        "Several pharmacies and clinics are located within walking distance, addressing healthcare needs.",
+        "Sidewalk quality in the immediate vicinity appears to be mixed, with potential issues for mobility devices.",
+        "The area offers a reasonable number of essential services like grocery stores and pharmacies nearby.",
+        "Online reviews and city data are needed to assess accessibility obstacles like curb cuts, sidewalk width, and gradient changes."
+      ],
+      "positive_aspects": [
+        "Excellent public transportation options are available.",
+        "Healthcare and essential services are relatively accessible.",
+        "The presence of multiple pharmacies suggests a focus on health accessibility."
+      ],
+      "concerns": [
+        "Sidewalk quality may present challenges for individuals with mobility impairments.",
+        "Detailed information regarding wheelchair accessibility of specific businesses at the target address and surrounding area is lacking.",
+        "Further investigation is needed to fully assess the level of accessibility."
+      ],
+      "data_summary": "Summary of 0 sources",
+      "web_sources": [],
+      "sources_count": 0,
+      "researched_at": "2025-10-26T13:32:00.777Z",
+      "address": "2587-2589 Telegraph Ave, Berkeley, CA 94704"
+    }
+  },
+  "security_score": 35,
+  "accessibility_score": 70
+}

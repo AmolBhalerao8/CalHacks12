@@ -1,0 +1,21 @@
+{
+  "apartment_id": "apt_11a1c3b610a2",
+  "address": "581 Pomona Ave Chico, CA 95928",
+  "price": "$2100 - $2150/month",
+  "listing_url": "https://www.rentcollegepads.com/city/chico-ca/listings/pomona-townhomes-48013",
+  "scraped_at": "2025-10-26T15:38:20.685Z",
+  "html_file": "apt_11a1c3b610a2.html",
+  "html_size_bytes": 238524,
+  "details": {},
+  "amenities": [],
+  "utilities": {},
+  "contact": {},
+  "pet_policy": null,
+  "parking": null,
+  "coordinates": {
+    "lat": 39.71823,
+    "lon": -121.850872,
+    "place_name": "581 Pomona Avenue, Chico, California 95928, United States",
+    "geocoded_at": "2025-10-26T16:02:03.930Z"
+  }
+}

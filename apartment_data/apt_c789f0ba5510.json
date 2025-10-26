@@ -1,0 +1,21 @@
+{
+  "apartment_id": "apt_c789f0ba5510",
+  "address": "957 E 1st Ave, Chico, CA 95926",
+  "price": "$2,395/month",
+  "listing_url": "https://www.apartments.com/957-e-1st-ave-chico-ca/11rtn24/",
+  "scraped_at": "2025-10-26T16:00:30.337Z",
+  "html_file": "apt_c789f0ba5510.html",
+  "html_size_bytes": 186467,
+  "details": {},
+  "amenities": [],
+  "utilities": {},
+  "contact": {},
+  "pet_policy": null,
+  "parking": null,
+  "coordinates": {
+    "lat": 39.743524,
+    "lon": -121.833444,
+    "place_name": "957 East 1st Avenue, Chico, California 95926, United States",
+    "geocoded_at": "2025-10-26T16:02:19.388Z"
+  }
+}

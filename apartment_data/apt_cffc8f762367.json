@@ -1,0 +1,21 @@
+{
+  "apartment_id": "apt_cffc8f762367",
+  "address": "1131 W 3rd Street, Chico, CA 95926, USA",
+  "price": "$1015/month",
+  "listing_url": "https://www.rentcollegepads.com/city/chico-ca/listings/1131-w-3rd-street-49192",
+  "scraped_at": "2025-10-26T15:38:21.467Z",
+  "html_file": "apt_cffc8f762367.html",
+  "html_size_bytes": 181210,
+  "details": {},
+  "amenities": [],
+  "utilities": {},
+  "contact": {},
+  "pet_policy": null,
+  "parking": null,
+  "coordinates": {
+    "lat": 39.722775,
+    "lon": -121.849082,
+    "place_name": "1131 West 3rd Street, Chico, California 95928, United States",
+    "geocoded_at": "2025-10-26T16:02:06.490Z"
+  }
+}

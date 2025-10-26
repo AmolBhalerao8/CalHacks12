@@ -1,0 +1,21 @@
+{
+  "apartment_id": "apt_d7e7822508f3",
+  "address": "555 Nord Ave, Chico, CA 95926",
+  "price": "$1,175 - $1,595/month",
+  "listing_url": "https://www.apartments.com/the-timbers-iv-group-chico-ca/trq8zhb/",
+  "scraped_at": "2025-10-26T15:38:18.000Z",
+  "html_file": "apt_d7e7822508f3.html",
+  "html_size_bytes": 336518,
+  "details": {},
+  "amenities": [],
+  "utilities": {},
+  "contact": {},
+  "pet_policy": null,
+  "parking": null,
+  "coordinates": {
+    "lat": 39.72787,
+    "lon": -121.854404,
+    "place_name": "555 Nord Avenue, Chico, California 95926, United States",
+    "geocoded_at": "2025-10-26T16:01:54.709Z"
+  }
+}

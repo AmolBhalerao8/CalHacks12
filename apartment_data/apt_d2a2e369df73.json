@@ -1,0 +1,133 @@
+{
+  "apartment_id": "apt_d2a2e369df73",
+  "address": "Parker House | 2511-2515 Parker St #205, Berkeley, CA 94704",
+  "price": "$3,195 - $3,995/mo",
+  "listing_url": "https://www.trulia.com/building/parker-house-2511-2515-parker-st-berkeley-ca-94704-2750774502",
+  "scraped_at": "2025-10-26T04:30:28.677Z",
+  "html_file": "apt_d2a2e369df73.html",
+  "html_size_bytes": 347563,
+  "details": {
+    "bedrooms": null,
+    "bathrooms": null,
+    "square_feet": null,
+    "deposit": null,
+    "lease_length": null,
+    "available_date": null
+  },
+  "amenities": [
+    "Laundry Facilities",
+    "Gated Entry"
+  ],
+  "utilities": {
+    "water": "included",
+    "electricity": null,
+    "internet": null,
+    "gas": null
+  },
+  "contact": {
+    "phone": "(510) 573-7691",
+    "email": null,
+    "office_hours": "Mon-Fri 9:00am to 5:00pm"
+  },
+  "pet_policy": "Pets allowed",
+  "parking": "Parking Lot",
+  "coordinates": {
+    "lat": 37.861217,
+    "lon": -122.274432,
+    "place_name": "Parker Street, Berkeley, California 94704, United States",
+    "geocoded_at": "2025-10-26T12:12:29.991Z"
+  },
+  "research_agents": {
+    "pet_friendliness": {
+      "overall_score": 78,
+      "sub_metrics": {
+        "park_proximity": 85,
+        "veterinary_access": 75,
+        "pet_stores": 70,
+        "walking_quality": 80,
+        "pet_amenities": 80
+      },
+      "key_findings": [
+        "Several parks and green spaces suitable for dogs are located within a reasonable distance of Parker House, including Ohlone Park and Live Oak Park.",
+        "Multiple veterinary clinics are accessible within a short driving or bus ride. Some clinics are within walking distance. Finding a vet is feasible.",
+        "Pet supply stores and grooming services are available nearby, although a bit further than the parks. A short bus ride or drive is likely required.",
+        "The neighborhood appears to offer good walking conditions for pets, with sidewalks and residential streets. The proximity to parks enhances walking options.",
+        "Several pet-friendly restaurants with outdoor seating options are located within a reasonable distance of Parker House."
+      ],
+      "positive_aspects": [
+        "Good access to parks and green spaces for dogs.",
+        "Availability of veterinary care in the vicinity.",
+        "Decent walking environment for pets."
+      ],
+      "concerns": [
+        "Pet supply stores and groomers are not immediately adjacent to Parker House, requiring a bit of travel."
+      ],
+      "data_summary": "Parker House enjoys a good level of pet-friendliness due to its proximity to parks, accessible veterinary services, and a walkable environment. While pet stores and grooming are slightly further afield, they are still readily accessible. Pet-friendly restaurants add to the appeal. The overall location seems favorable for pet owners.",
+      "web_sources": [],
+      "sources_count": 0,
+      "researched_at": "2025-10-26T13:47:08.819Z",
+      "address": "Parker House | 2511-2515 Parker St #205, Berkeley, CA 94704"
+    },
+    "accessibility": {
+      "overall_score": 75,
+      "sub_metrics": {
+        "public_transit": 85,
+        "healthcare_access": 70,
+        "sidewalk_quality": 75,
+        "wheelchair_friendly": 70,
+        "essential_services": 80
+      },
+      "key_findings": [
+        "Multiple bus lines serve Parker Street, providing convenient public transit options.",
+        "Several medical clinics and pharmacies are located within a reasonable walking distance.",
+        "Sidewalk conditions appear generally good, but some uneven surfaces and potential obstacles may exist.",
+        "Wheelchair accessibility information for Parker House itself is limited.",
+        "Essential services such as grocery stores and pharmacies are within walking distance, increasing accessibility for daily needs."
+      ],
+      "positive_aspects": [
+        "Good public transportation options with frequent bus service.",
+        "Proximity to healthcare providers and pharmacies."
+      ],
+      "concerns": [
+        "Limited information on wheelchair accessibility for Parker House itself.",
+        "Potential sidewalk irregularities could pose challenges for individuals with mobility impairments."
+      ],
+      "data_summary": "Based on web searches, the area around 2511-2515 Parker St #205, Berkeley, CA 94704 offers good access to public transit and healthcare. Essential services are also within a reasonable distance. However, specific wheelchair accessibility information for Parker House is lacking, and potential sidewalk irregularities may present challenges for people with mobility impairments.",
+      "web_sources": [],
+      "sources_count": 0,
+      "researched_at": "2025-10-26T13:48:29.972Z",
+      "address": "Parker House | 2511-2515 Parker St #205, Berkeley, CA 94704"
+    },
+    "security": {
+      "overall_score": 25,
+      "sub_metrics": {
+        "crime_rate": 30,
+        "police_presence": 20,
+        "community_safety": 20,
+        "recent_incidents": 30,
+        "safety_infrastructure": 25
+      },
+      "key_findings": [
+        "Limited recent crime data available for the precise address of Parker House (2511-2515 Parker St #205, Berkeley, CA 94704).",
+        "General Berkeley crime statistics suggest property crime is a concern.",
+        "Community forums indicate general safety concerns around the Southside neighborhood of Berkeley, where Parker Street is located.",
+        "Lack of specific safety infrastructure details available for the immediate vicinity of Parker House."
+      ],
+      "positive_aspects": [
+        "Berkeley has active community watch programs and neighborhood initiatives aimed at improving safety."
+      ],
+      "concerns": [
+        "The Southside neighborhood has a reputation for higher crime rates compared to other areas of Berkeley.",
+        "Lack of readily available, address-specific crime data makes a precise risk assessment difficult."
+      ],
+      "data_summary": "Due to the lack of specific data available and no provided pre-scraped sources, this analysis is based on general information regarding the Berkeley area and its perceived safety. Parker House is in the Southside neighborhood. More granular data is needed for an accurate security profile.",
+      "web_sources": [],
+      "sources_count": 0,
+      "researched_at": "2025-10-26T13:49:37.332Z",
+      "address": "Parker House | 2511-2515 Parker St #205, Berkeley, CA 94704"
+    }
+  },
+  "pet_friendliness_score": 78,
+  "accessibility_score": 75,
+  "security_score": 25
+}

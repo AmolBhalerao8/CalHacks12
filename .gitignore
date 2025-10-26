@@ -1,0 +1,66 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Environment variables (IMPORTANT - contains API keys)
+.env
+.env.local
+.env.*.local
+
+# Downloaded apartment data and cache
+apartments_data/
+*.html
+query_cache.json
+apartments_index.json
+distance_cache.json
+coordinate_cache.json
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# Build outputs (if any)
+dist/
+build/
+
+# Test coverage
+coverage/
+
+# Python cache (if any)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Documentation (keeping README)
+SETUP_CHECKLIST.md
+PROJECT_SUMMARY.md
+STAGE*.md
+*SUMMARY.md
+*UPGRADE.md
+CHANGELOG*.md
+IMPLEMENTATION*.md
+MODULE_STRUCTURE.md
+QUICK_MODULE_REFERENCE.md
+

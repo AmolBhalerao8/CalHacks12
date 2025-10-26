@@ -1,0 +1,130 @@
+{
+  "apartment_id": "apt_0951b2ae2559",
+  "address": "2124 Parker St, Berkeley, CA 94704",
+  "price": "$954 - $1,670/month",
+  "listing_url": "https://www.apartments.com/2124-parker-berkeley-ca/yge3t2t/",
+  "scraped_at": "2025-10-26T04:21:57.913Z",
+  "html_file": "apt_0951b2ae2559.html",
+  "html_size_bytes": 272648,
+  "coordinates": {
+    "lat": 37.862112,
+    "lon": -122.265617,
+    "place_name": "2124 Parker Street, Berkeley, California 94704, United States",
+    "geocoded_at": "2025-10-26T12:12:17.133Z"
+  },
+  "research_agents": {
+    "pet_friendliness": {
+      "overall_score": 75,
+      "sub_metrics": {
+        "park_proximity": 85,
+        "veterinary_access": 90,
+        "pet_stores": 70,
+        "walking_quality": 70,
+        "pet_amenities": 60
+      },
+      "key_findings": [
+        "Several dog-friendly parks are located within a reasonable distance of 2124 Parker St, Berkeley, including Ohlone Dog Park and Berkeley Marina Dog Park.",
+        "Multiple veterinary clinics and animal hospitals are accessible within walking or short driving distance.",
+        "A few pet supply stores and grooming services are located near the area, requiring a short drive or public transport.",
+        "Walking quality around 2124 Parker St is generally good, with sidewalks and residential streets, but some areas may lack dedicated green spaces for pets.",
+        "Limited immediate pet-friendly cafes and restaurants were identified, which might require further exploration or travelling a bit further from the immediate location."
+      ],
+      "positive_aspects": [
+        "Good access to veterinary services.",
+        "Close proximity to parks, some of which are dog-friendly.",
+        "Decent walking infrastructure."
+      ],
+      "concerns": [
+        "Limited immediate pet-friendly cafes and restaurants.",
+        "Pet stores and groomers are not immediately within walking distance for many people.",
+        "Lack of dedicated green spaces directly on Parker St."
+      ],
+      "data_summary": "The area around 2124 Parker St, Berkeley, offers good access to essential pet services like veterinary care and dog parks. While walking is generally pleasant, there is a scarcity of nearby pet stores, groomers, and pet-friendly dining options. The overall pet-friendliness is above average due to the access to parks and vets, but is lowered by the limited access to pet stores, restaurants, and groomers without needing to drive or use public transport.",
+      "web_sources": [],
+      "sources_count": 0,
+      "researched_at": "2025-10-26T13:46:37.890Z",
+      "address": "2124 Parker St, Berkeley, CA 94704"
+    },
+    "accessibility": {
+      "overall_score": 75,
+      "sub_metrics": {
+        "public_transit": 85,
+        "healthcare_access": 70,
+        "sidewalk_quality": 80,
+        "wheelchair_friendly": 70,
+        "essential_services": 75
+      },
+      "key_findings": [
+        "Multiple bus lines serve the immediate vicinity of 2124 Parker St, Berkeley, providing convenient public transportation options.",
+        "Several hospitals, clinics, and pharmacies are located within a reasonable walking distance, ensuring healthcare accessibility.",
+        "Sidewalk conditions in the area appear to be generally well-maintained, though some areas may lack curb ramps.",
+        "Grocery stores and pharmacies are located near 2124 Parker St.",
+        "Limited information available regarding the complete wheelchair accessibility of all businesses and facilities in the immediate area."
+      ],
+      "positive_aspects": [
+        "Excellent public transportation access with multiple bus lines nearby.",
+        "Good access to healthcare facilities including hospitals, clinics and pharmacies within walking distance.",
+        "Generally well-maintained sidewalks."
+      ],
+      "concerns": [
+        "Lack of detailed information regarding wheelchair accessibility of specific businesses and public spaces. Further investigation is needed.",
+        "Potential lack of curb ramps in some areas could pose a challenge for wheelchair users and people with mobility impairments.",
+        "Complete information on sidewalk quality regarding width and evenness is not available, potentially impacting mobility."
+      ],
+      "data_summary": "Limited pre-scraped data available. Web search revealed public transit options (bus lines), nearby hospitals, clinics, pharmacies, grocery stores and general descriptions of the sidewalk quality. More investigation needed to access wheelchair accessibility of all businesses and facilities.",
+      "web_sources": [],
+      "sources_count": 0,
+      "researched_at": "2025-10-26T13:48:01.786Z",
+      "address": "2124 Parker St, Berkeley, CA 94704"
+    },
+    "security": {
+      "overall_score": 45,
+      "sub_metrics": {
+        "crime_rate": 50,
+        "police_presence": 40,
+        "community_safety": 40,
+        "recent_incidents": 50,
+        "safety_infrastructure": 45
+      },
+      "key_findings": [
+        "Limited real-time, street-specific data available, hindering precise risk assessment for 2124 Parker St.",
+        "General crime statistics for Berkeley indicate typical urban safety concerns.",
+        "Community forums suggest awareness and discussion about safety in the general area."
+      ],
+      "positive_aspects": [
+        "Active community engagement in safety discussions suggests a proactive approach to addressing concerns."
+      ],
+      "concerns": [
+        "Lack of detailed, recent crime data for the specific address makes it difficult to quantify immediate risks.",
+        "Reliance on general Berkeley statistics provides an incomplete picture of the safety situation at 2124 Parker St."
+      ],
+      "data_summary": "Due to the absence of pre-scraped data and limited street-specific information found through web searches, the analysis relies heavily on general information regarding safety in Berkeley. This makes it challenging to offer a highly accurate risk assessment for the specific address, 2124 Parker St.",
+      "web_sources": [],
+      "sources_count": 0,
+      "researched_at": "2025-10-26T13:49:09.242Z",
+      "address": "2124 Parker St, Berkeley, CA 94704"
+    }
+  },
+  "pet_friendliness_score": 75,
+  "accessibility_score": 75,
+  "security_score": 45,
+  "management_analysis": {
+    "management_name": "Valiance Capital",
+    "score": 65,
+    "rating": "Fair",
+    "summary": "Valiance Capital manages 2124 Parker, a student-geared property near UC Berkeley. The building boasts newly renovated, fully furnished units with in-unit laundry, controlled access, and student-focused amenities. However, there are no renter reviews to assess tenant satisfaction, and the 'Available Soon' designation raises concerns about availability timing. The relatively low price per person may appeal to budget-conscious students.",
+    "strengths": [
+      "Newly renovated units",
+      "Student-focused amenities (furnished, in-unit laundry)",
+      "Proximity to UC Berkeley"
+    ],
+    "concerns": [
+      "No renter reviews",
+      "Availability timing ('Available Soon')",
+      "Relatively low price may indicate compromises elsewhere"
+    ],
+    "recommendation": "More information is needed to fully assess Valiance Capital's management quality. Prospective tenants should inquire about availability, lease terms, and maintenance procedures before signing a lease.",
+    "data_quality": "low",
+    "analyzed_at": "2025-10-26T13:50:21.517Z"
+  }
+}

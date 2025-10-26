@@ -1,0 +1,21 @@
+{
+  "apartment_id": "apt_4daa22360e7a",
+  "address": "710 Nord Ave, Chico, CA 95926",
+  "price": "$1,350/month",
+  "listing_url": "https://www.apartments.com/stadium-village-apartments-chico-ca/fw36zyr/",
+  "scraped_at": "2025-10-26T15:38:17.811Z",
+  "html_file": "apt_4daa22360e7a.html",
+  "html_size_bytes": 234220,
+  "details": {},
+  "amenities": [],
+  "utilities": {},
+  "contact": {},
+  "pet_policy": null,
+  "parking": null,
+  "coordinates": {
+    "lat": 39.729501,
+    "lon": -121.854929,
+    "place_name": "710 Nord Avenue, Chico, California 95926, United States",
+    "geocoded_at": "2025-10-26T16:01:54.043Z"
+  }
+}

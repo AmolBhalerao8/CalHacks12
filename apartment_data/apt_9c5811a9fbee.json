@@ -1,0 +1,21 @@
+{
+  "apartment_id": "apt_9c5811a9fbee",
+  "address": "161-261 Cohasset Ln, Chico, CA 95926",
+  "price": "$1,325 - $1,450/month",
+  "listing_url": "https://www.apartments.com/riverside-apartments-chico-ca/ge4eexw/",
+  "scraped_at": "2025-10-26T15:38:19.052Z",
+  "html_file": "apt_9c5811a9fbee.html",
+  "html_size_bytes": 273294,
+  "details": {},
+  "amenities": [],
+  "utilities": {},
+  "contact": {},
+  "pet_policy": null,
+  "parking": null,
+  "coordinates": {
+    "lat": 39.747566,
+    "lon": -121.842403,
+    "place_name": "Chico, California 95926, United States",
+    "geocoded_at": "2025-10-26T16:01:58.095Z"
+  }
+}

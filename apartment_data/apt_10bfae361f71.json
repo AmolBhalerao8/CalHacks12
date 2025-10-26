@@ -1,0 +1,21 @@
+{
+  "apartment_id": "apt_10bfae361f71",
+  "address": "1270 East Ave, Chico, CA 95926",
+  "price": "$1,645/month",
+  "listing_url": "https://www.apartments.com/enclave-apartments-chico-ca/xxy3bnm/",
+  "scraped_at": "2025-10-26T15:38:17.417Z",
+  "html_file": "apt_10bfae361f71.html",
+  "html_size_bytes": 258343,
+  "details": {},
+  "amenities": [],
+  "utilities": {},
+  "contact": {},
+  "pet_policy": null,
+  "parking": null,
+  "coordinates": {
+    "lat": 39.761925,
+    "lon": -121.827475,
+    "place_name": "1270 East Avenue, Chico, California 95926, United States",
+    "geocoded_at": "2025-10-26T16:01:52.679Z"
+  }
+}

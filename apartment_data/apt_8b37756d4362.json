@@ -1,0 +1,21 @@
+{
+  "apartment_id": "apt_8b37756d4362",
+  "address": "2225 Bar Triangle St, Chico, CA 95928",
+  "price": "$1,057 - $1,465/month",
+  "listing_url": "https://www.apartments.com/bar-triangle-chico-ca/9ec0hl5/",
+  "scraped_at": "2025-10-26T15:38:15.572Z",
+  "html_file": "apt_8b37756d4362.html",
+  "html_size_bytes": 252332,
+  "details": {},
+  "amenities": [],
+  "utilities": {},
+  "contact": {},
+  "pet_policy": null,
+  "parking": null,
+  "coordinates": {
+    "lat": 39.720868,
+    "lon": -121.796442,
+    "place_name": "2225 Bar Triangle Street, Chico, California 95928, United States",
+    "geocoded_at": "2025-10-26T16:01:46.467Z"
+  }
+}

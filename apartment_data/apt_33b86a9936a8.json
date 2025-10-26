@@ -1,0 +1,15 @@
+{
+  "apartment_id": "apt_33b86a9936a8",
+  "address": "2832 Derby St, Berkeley, CA 94705",
+  "price": "$1,321 - $1,850/month",
+  "listing_url": "https://www.apartments.com/2832-derby-st-berkeley-ca/4t10e8h/",
+  "scraped_at": "2025-10-26T04:21:57.965Z",
+  "html_file": "apt_33b86a9936a8.html",
+  "html_size_bytes": 275779,
+  "coordinates": {
+    "lat": 37.86212,
+    "lon": -122.249683,
+    "place_name": "2832 Derby Street, Berkeley, California 94705, United States",
+    "geocoded_at": "2025-10-26T12:12:23.583Z"
+  }
+}

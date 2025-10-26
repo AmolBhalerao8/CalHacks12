@@ -1,0 +1,22 @@
+{
+  "apartment_id": "apt_90ab61fe0b8d",
+  "target_location": "South Berkeley, Berkeley, California, United States",
+  "target_location_key": "dist_f1e236c8",
+  "target_coordinates": {
+    "lat": 37.85096,
+    "lon": -122.27077
+  },
+  "apartment_coordinates": {
+    "lat": 37.86223,
+    "lon": -122.262198
+  },
+  "distance": {
+    "distanceMeters": 1654.38,
+    "distanceMiles": 1.0279837549800002,
+    "durationMinutes": 18,
+    "distanceFormatted": "1.03 miles",
+    "durationFormatted": "18 min walk",
+    "method": "walking_route"
+  },
+  "calculated_at": "2025-10-26T12:12:32.626Z"
+}

@@ -1,0 +1,21 @@
+{
+  "apartment_id": "apt_e12968f25458",
+  "address": "621 Pomona Ave Chico, CA 95928",
+  "price": "N/A",
+  "listing_url": "https://www.rentcollegepads.com/city/chico-ca/listings/redwood-cove-48016",
+  "scraped_at": "2025-10-26T15:38:21.083Z",
+  "html_file": "apt_e12968f25458.html",
+  "html_size_bytes": 311762,
+  "details": {},
+  "amenities": [],
+  "utilities": {},
+  "contact": {},
+  "pet_policy": null,
+  "parking": null,
+  "coordinates": {
+    "lat": 39.71784,
+    "lon": -121.84993,
+    "place_name": "621 Pomona Avenue, Chico, California 95928, United States",
+    "geocoded_at": "2025-10-26T16:02:05.223Z"
+  }
+}

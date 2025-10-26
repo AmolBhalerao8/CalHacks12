@@ -1,0 +1,15 @@
+{
+  "apartment_id": "apt_c513d32db0bf",
+  "address": "1910-1916 Oxford St, Berkeley, CA 94704",
+  "price": "$3,499 - $4,599/month",
+  "listing_url": "https://www.apartments.com/sterling-oxford-berkeley-ca/2s2elpb/",
+  "scraped_at": "2025-10-26T04:21:57.944Z",
+  "html_file": "apt_c513d32db0bf.html",
+  "html_size_bytes": 325578,
+  "coordinates": {
+    "lat": 37.881261,
+    "lon": -122.267167,
+    "place_name": "Oxford Street, Berkeley, California 94709, United States",
+    "geocoded_at": "2025-10-26T12:12:22.999Z"
+  }
+}

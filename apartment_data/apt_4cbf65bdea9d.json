@@ -1,0 +1,21 @@
+{
+  "apartment_id": "apt_4cbf65bdea9d",
+  "address": "1145 W 9th St, Chico, CA 95928",
+  "price": "N/A",
+  "listing_url": "https://www.apartments.com/creekview-homes-chico-ca/h831gz3/",
+  "scraped_at": "2025-10-26T15:38:13.413Z",
+  "html_file": "apt_4cbf65bdea9d.html",
+  "html_size_bytes": 253871,
+  "details": {},
+  "amenities": [],
+  "utilities": {},
+  "contact": {},
+  "pet_policy": null,
+  "parking": null,
+  "coordinates": {
+    "lat": 39.718501,
+    "lon": -121.844729,
+    "place_name": "1145 West 9th Street, Chico, California 95928, United States",
+    "geocoded_at": "2025-10-26T16:01:39.478Z"
+  }
+}

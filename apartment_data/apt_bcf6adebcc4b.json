@@ -1,0 +1,15 @@
+{
+  "apartment_id": "apt_bcf6adebcc4b",
+  "address": "4901 Broadway, Oakland, CA 94611",
+  "price": "$2,374 - $3,922/month",
+  "listing_url": "https://www.apartments.com/baxter-on-broadway-oakland-ca/2mqvyzc/",
+  "scraped_at": "2025-10-26T04:21:57.820Z",
+  "html_file": "apt_bcf6adebcc4b.html",
+  "html_size_bytes": 704617,
+  "coordinates": {
+    "lat": 37.8341,
+    "lon": -122.253035,
+    "place_name": "4901 Broadway, Oakland, California 94611, United States",
+    "geocoded_at": "2025-10-26T12:12:20.085Z"
+  }
+}

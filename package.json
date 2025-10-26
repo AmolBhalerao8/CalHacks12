@@ -1,0 +1,34 @@
+{
+  "name": "adrei",
+  "version": "1.0.0",
+  "description": "ADREI - AI-Driven Real Estate Intelligence System. Advanced property analysis using multi-agent AI framework, Bright Data, and Google Gemini",
+  "main": "apartment-finder.js",
+  "type": "module",
+  "scripts": {
+    "start": "node apartment-finder.js",
+    "web": "node web-server.js",
+    "test": "node brightdata_api_demo.js"
+  },
+  "keywords": [
+    "adrei",
+    "ai",
+    "real-estate",
+    "apartment",
+    "rental",
+    "intelligence",
+    "multi-agent",
+    "bright-data",
+    "gemini",
+    "property-analysis"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@google/generative-ai": "^0.2.1",
+    "@mapbox/mapbox-sdk": "^0.16.0",
+    "dotenv": "^16.3.1",
+    "express": "^4.21.2",
+    "node-fetch": "^3.3.2",
+    "readline": "^1.3.0"
+  }
+}

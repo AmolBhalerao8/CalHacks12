@@ -1,0 +1,21 @@
+{
+  "apartment_id": "apt_01e01f9f8438",
+  "address": "621 Pomona Ave, Chico, CA 95928",
+  "price": "$580 - $1,730/month",
+  "listing_url": "https://www.apartments.com/redwood-cove-apartments-chico-ca/s5th4s6/",
+  "scraped_at": "2025-10-26T15:38:13.654Z",
+  "html_file": "apt_01e01f9f8438.html",
+  "html_size_bytes": 304934,
+  "details": {},
+  "amenities": [],
+  "utilities": {},
+  "contact": {},
+  "pet_policy": null,
+  "parking": null,
+  "coordinates": {
+    "lat": 39.71784,
+    "lon": -121.84993,
+    "place_name": "621 Pomona Avenue, Chico, California 95928, United States",
+    "geocoded_at": "2025-10-26T16:01:40.173Z"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "apartment_id": "apt_69fc2297f11d",
+  "address": "476 E Lassen Ave, Chico, CA 95973",
+  "price": "$1,150 - $1,400/month",
+  "listing_url": "https://www.apartments.com/joshua-tree-apartments-chico-ca/fxsglpt/",
+  "scraped_at": "2025-10-26T15:38:19.664Z",
+  "html_file": "apt_69fc2297f11d.html",
+  "html_size_bytes": 305856,
+  "details": {},
+  "amenities": [],
+  "utilities": {},
+  "contact": {},
+  "pet_policy": null,
+  "parking": null,
+  "coordinates": {
+    "lat": 39.765612,
+    "lon": -121.860066,
+    "place_name": "476 East Lassen Avenue, Chico, California 95973, United States",
+    "geocoded_at": "2025-10-26T16:02:00.147Z"
+  }
+}

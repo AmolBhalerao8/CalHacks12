@@ -1,0 +1,136 @@
+{
+  "apartment_id": "apt_dce28592a5e8",
+  "address": "1111 W 8th St, Chico, CA 95928",
+  "price": "$749 - $2,649/month",
+  "listing_url": "https://www.apartments.com/the-edge-chico-ca/k4vjygb/",
+  "scraped_at": "2025-10-26T15:38:11.137Z",
+  "html_file": "apt_dce28592a5e8.html",
+  "html_size_bytes": 291427,
+  "details": {
+    "bedrooms": null,
+    "bathrooms": null,
+    "square_feet": null,
+    "deposit": null,
+    "lease_length": "12 months",
+    "available_date": "2025-06-09"
+  },
+  "amenities": [
+    "Grill",
+    "Attached garage in three bedroom townhomes",
+    "Flat screen TVs in living room and bedrooms",
+    "Individual heating/cooling in each room",
+    "Leases offered by the bed / Individual Leasing",
+    "Modern finishes throughout",
+    "Community BBQ area",
+    "In-unit washer and dryer",
+    "Off-street parking",
+    "24-hour emergency maintenance service",
+    "Private balcony",
+    "Spacious three & four bedroom apartment homes",
+    "En-suite bathrooms in each room",
+    "Wood plank floors",
+    "Heating",
+    "Balcony"
+  ],
+  "utilities": {
+    "water": null,
+    "electricity": null,
+    "internet": null,
+    "gas": null
+  },
+  "contact": {
+    "phone": "(530) 767-3981",
+    "email": null,
+    "office_hours": "Monday - Friday, 8am - 5pm"
+  },
+  "pet_policy": null,
+  "parking": null,
+  "coordinates": {
+    "lat": 39.71925,
+    "lon": -121.84493,
+    "place_name": "1111 West 8th Street, Chico, California 95928, United States",
+    "geocoded_at": "2025-10-26T16:01:38.779Z"
+  },
+  "research_agents": {
+    "security": {
+      "overall_score": 35,
+      "sub_metrics": {
+        "crime_rate": 40,
+        "police_presence": 30,
+        "community_safety": 30,
+        "recent_incidents": 35,
+        "safety_infrastructure": 40
+      },
+      "key_findings": [
+        "Limited information is available regarding recent crime reports specifically for 1111 W 8th St, Chico, CA.",
+        "Community discussions suggest concerns about overall safety in Chico, but no mentions are directly linked to the specific address.",
+        "Data on police presence and response times for the area is not readily accessible."
+      ],
+      "positive_aspects": [
+        "No specific positive safety aspects were found for the address in the current web searches."
+      ],
+      "concerns": [
+        "Lack of readily available crime statistics makes it difficult to assess the true risk level.",
+        "General community safety concerns in Chico could potentially affect this address."
+      ],
+      "data_summary": "Web searches for recent crime reports, safety news, police statistics, and community safety discussions related to 1111 W 8th St, Chico, CA, yielded limited specific information. General safety concerns in Chico were noted, but no direct links or incidents were identified at the address.",
+      "web_sources": [],
+      "sources_count": 0,
+      "researched_at": "2025-10-26T16:03:48.908Z",
+      "address": "1111 W 8th St, Chico, CA 95928"
+    },
+    "accessibility": {
+      "overall_score": 65,
+      "sub_metrics": {
+        "public_transit": 70,
+        "healthcare_access": 60,
+        "sidewalk_quality": 65,
+        "wheelchair_friendly": 60,
+        "essential_services": 70
+      },
+      "key_findings": [
+        "Multiple bus stops are located within walking distance of 1111 W 8th St, Chico, CA 95928, facilitating public transportation access.",
+        "Several healthcare providers, including clinics and pharmacies, are situated within a reasonable walking distance, providing relatively good access to medical services.",
+        "Sidewalk conditions in the area appear to be mixed, with some sections in good repair while others may present obstacles for wheelchair users due to cracks or uneven surfaces.",
+        "Essential services such as grocery stores and pharmacies are readily accessible, contributing to independent living for individuals with mobility challenges."
+      ],
+      "positive_aspects": [
+        "Proximity to public transportation options enhances accessibility for those without personal vehicles.",
+        "Availability of nearby healthcare facilities and pharmacies ensures convenient access to medical care.",
+        "The presence of essential services contributes to the overall livability and independence of the area."
+      ],
+      "concerns": [
+        "Variations in sidewalk quality may pose challenges for wheelchair users and individuals with mobility impairments.",
+        "Lack of detailed information regarding specific wheelchair accessibility features at nearby businesses (e.g., ramps, accessible restrooms) limits a comprehensive assessment."
+      ],
+      "data_summary": "Based on web searches, the area around 1111 W 8th St, Chico, CA, offers reasonably good access to public transit, healthcare, and essential services. However, sidewalk quality is variable, which may create accessibility challenges for some individuals. A complete accessibility audit is recommended to verify wheelchair access to buildings and evaluate sidewalk conditions thoroughly.",
+      "web_sources": [],
+      "sources_count": 0,
+      "researched_at": "2025-10-26T16:06:32.183Z",
+      "address": "1111 W 8th St, Chico, CA 95928"
+    }
+  },
+  "security_score": 35,
+  "accessibility_score": 65,
+  "management_analysis": {
+    "management_name": "OSM Investment Company",
+    "score": 65,
+    "rating": "Fair",
+    "summary": "OSM Investment Company manages The Edge apartments. While the property is relatively new (built in 2020) and offers modern amenities, reviews indicate concerns about responsiveness and property maintenance. There is a one month free rent special, but prospective renters should carefully review lease terms and any policies for compensation for repairs. More recent feedback is necessary to better assess current management effectiveness.",
+    "strengths": [
+      "Newer construction (2020)",
+      "Modern amenities",
+      "Move-in specials (one month free rent)",
+      "Language support: English & Spanish"
+    ],
+    "concerns": [
+      "Negative reviews about responsiveness to issues (internet outages, stove repair)",
+      "Concerns regarding communication post move-out and security deposit returns",
+      "Average blended score (3.9) from Apartments.com",
+      "One negative review mentions dishonest or contradictory statements from front office"
+    ],
+    "recommendation": "Prospective renters should investigate recent reviews or contact current residents and should carefully review the lease terms, inspect the property thoroughly, and document all communications with the property management.",
+    "data_quality": "medium",
+    "analyzed_at": "2025-10-26T16:08:14.350Z"
+  }
+}

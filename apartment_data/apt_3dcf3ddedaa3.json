@@ -1,0 +1,15 @@
+{
+  "apartment_id": "apt_3dcf3ddedaa3",
+  "address": "510-512 El Cerrito Plz, El Cerrito, CA 94530",
+  "price": "$2,600 - $4,600/month",
+  "listing_url": "https://www.apartments.com/metro-510-el-cerrito-ca/4m025wl/",
+  "scraped_at": "2025-10-26T04:21:57.923Z",
+  "html_file": "apt_3dcf3ddedaa3.html",
+  "html_size_bytes": 387443,
+  "coordinates": {
+    "lat": 37.899843,
+    "lon": -122.299764,
+    "place_name": "El Cerrito Plaza, El Cerrito, California 94530, United States",
+    "geocoded_at": "2025-10-26T12:12:30.572Z"
+  }
+}

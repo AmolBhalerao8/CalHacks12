@@ -1,0 +1,45 @@
+{
+  "apartment_id": "apt_6ebfc11db11f",
+  "address": "441 W 2nd Ave, Chico, CA 95926",
+  "price": "N/A",
+  "listing_url": "https://www.apartments.com/441-w-2nd-ave-chico-ca/9kmezz5/",
+  "scraped_at": "2025-10-26T16:00:08.852Z",
+  "html_file": "apt_6ebfc11db11f.html",
+  "html_size_bytes": 210346,
+  "details": {
+    "bedrooms": "4 bed",
+    "bathrooms": "2 bath",
+    "square_feet": "1,287 sq ft",
+    "deposit": null,
+    "lease_length": null,
+    "available_date": null
+  },
+  "amenities": [
+    "Air Conditioning",
+    "Dishwasher",
+    "Refrigerator",
+    "Patio",
+    "Ceiling Fans",
+    "Range",
+    "Walk To Campus"
+  ],
+  "utilities": {
+    "water": "included",
+    "electricity": null,
+    "internet": null,
+    "gas": null
+  },
+  "contact": {
+    "phone": "(530) 924-3478",
+    "email": null,
+    "office_hours": "Monday - Sunday, 12am - 12am"
+  },
+  "pet_policy": null,
+  "parking": "Off street parking available",
+  "coordinates": {
+    "lat": 39.736837,
+    "lon": -121.852429,
+    "place_name": "441 West 2nd Avenue, Chico, California 95926, United States",
+    "geocoded_at": "2025-10-26T16:02:10.452Z"
+  }
+}

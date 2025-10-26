@@ -1,0 +1,99 @@
+{
+  "apartment_id": "apt_c594625589a6",
+  "address": "1801 Shattuck Ave, Berkeley, CA 94709",
+  "price": "$1,900 - $6,950/month",
+  "listing_url": "https://www.apartments.com/hillside-village-berkeley-ca/9ftm1k6/",
+  "scraped_at": "2025-10-26T04:21:57.903Z",
+  "html_file": "apt_c594625589a6.html",
+  "html_size_bytes": 773907,
+  "details": {
+    "bedrooms": null,
+    "bathrooms": null,
+    "square_feet": null,
+    "deposit": null,
+    "lease_length": null,
+    "available_date": null
+  },
+  "amenities": [],
+  "utilities": {
+    "water": null,
+    "electricity": null,
+    "internet": null,
+    "gas": null
+  },
+  "contact": {
+    "phone": "(510) 680-1868",
+    "email": null,
+    "office_hours": "Mon-Fri 9am - 5pm"
+  },
+  "pet_policy": "Pets allowed",
+  "parking": null,
+  "coordinates": {
+    "lat": 37.874658,
+    "lon": -122.268356,
+    "place_name": "1801 Shattuck Avenue, Berkeley, California 94709, United States",
+    "geocoded_at": "2025-10-26T12:12:14.756Z"
+  },
+  "research_agents": {
+    "security": {
+      "overall_score": 45,
+      "sub_metrics": {
+        "crime_rate": 50,
+        "police_presence": 40,
+        "community_safety": 45,
+        "recent_incidents": 40,
+        "safety_infrastructure": 50
+      },
+      "key_findings": [
+        "Recent web searches indicate concerns about property crime and petty theft in the general downtown Berkeley area, which includes Shattuck Avenue.",
+        "Community forums and news articles suggest mixed feelings about safety, with some residents expressing concern over visibility and late-night activity.",
+        "Police presence in downtown Berkeley is reportedly variable, with some residents requesting increased foot patrols, particularly during evening hours."
+      ],
+      "positive_aspects": [
+        "The location is in a relatively active downtown area, which can deter some types of crime."
+      ],
+      "concerns": [
+        "Reports of property crime and petty theft in the downtown Berkeley area.",
+        "Variable police presence and concerns about late-night activity."
+      ],
+      "data_summary": "Based on web searches, the area around 1801 Shattuck Ave in Berkeley faces concerns related to property crime and variable police presence, with community sentiment reflecting a need for enhanced safety measures.",
+      "web_sources": [],
+      "sources_count": 0,
+      "researched_at": "2025-10-26T13:29:29.333Z",
+      "address": "1801 Shattuck Ave, Berkeley, CA 94709"
+    },
+    "accessibility": {
+      "overall_score": 75,
+      "sub_metrics": {
+        "public_transit": 90,
+        "healthcare_access": 80,
+        "sidewalk_quality": 70,
+        "wheelchair_friendly": 75,
+        "essential_services": 85
+      },
+      "key_findings": [
+        "Numerous public transit options are available near 1801 Shattuck Ave, including BART and multiple bus lines.",
+        "Several healthcare facilities, including clinics and pharmacies, are within walking distance.",
+        "Sidewalk conditions appear generally good but may have some uneven surfaces or obstructions in places.",
+        "The area offers a variety of essential services, such as grocery stores and pharmacies, easily accessible to residents and visitors.",
+        "Some online reviews suggest potential challenges for wheelchair users related to older building entrances and varying sidewalk quality."
+      ],
+      "positive_aspects": [
+        "Excellent public transit connectivity.",
+        "Close proximity to healthcare services.",
+        "Availability of essential services within walking distance."
+      ],
+      "concerns": [
+        "Sidewalk quality variations may pose challenges for some individuals with mobility impairments.",
+        "Potential accessibility limitations in older buildings could affect some visitors or residents."
+      ],
+      "data_summary": "Based on web searches for public transit, healthcare, sidewalk conditions, and accessibility reviews near 1801 Shattuck Ave, Berkeley.",
+      "web_sources": [],
+      "sources_count": 0,
+      "researched_at": "2025-10-26T13:32:29.635Z",
+      "address": "1801 Shattuck Ave, Berkeley, CA 94709"
+    }
+  },
+  "security_score": 45,
+  "accessibility_score": 75
+}

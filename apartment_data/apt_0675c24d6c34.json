@@ -1,0 +1,42 @@
+{
+  "apartment_id": "apt_0675c24d6c34",
+  "address": "1256 Warner St Unit C, Chico, CA",
+  "price": "N/A",
+  "listing_url": "https://www.apartments.com/1256-warner-st-chico-ca/jv2f234/",
+  "scraped_at": "2025-10-26T16:00:30.515Z",
+  "html_file": "apt_0675c24d6c34.html",
+  "html_size_bytes": 189514,
+  "details": {
+    "bedrooms": 4,
+    "bathrooms": 2,
+    "square_feet": 1500,
+    "deposit": "$1,850",
+    "lease_length": "12 months",
+    "available_date": "2025-09-16"
+  },
+  "amenities": [
+    "Air Conditioning",
+    "Dishwasher",
+    "Smoke Free",
+    "Heating"
+  ],
+  "utilities": {
+    "water": "included",
+    "electricity": "tenant pays",
+    "internet": null,
+    "gas": "tenant pays"
+  },
+  "contact": {
+    "phone": "(925) 940-7407",
+    "email": null,
+    "office_hours": null
+  },
+  "pet_policy": "Pets allowed",
+  "parking": "Surface Lot",
+  "coordinates": {
+    "lat": 39.73733,
+    "lon": -121.85446,
+    "place_name": "1256 Warner Street, Chico, California 95926, United States",
+    "geocoded_at": "2025-10-26T16:02:20.192Z"
+  }
+}

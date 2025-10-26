@@ -1,0 +1,129 @@
+{
+  "apartment_id": "apt_7b8a20bc261c",
+  "address": "2631 Durant Ave, Berkeley, CA 94704",
+  "price": "$1,470 - $3,200/month",
+  "listing_url": "https://www.apartments.com/the-durant-new-berkeley-ca/00cs0t2/",
+  "scraped_at": "2025-10-26T04:21:57.885Z",
+  "html_file": "apt_7b8a20bc261c.html",
+  "html_size_bytes": 428547,
+  "details": {
+    "bedrooms": null,
+    "bathrooms": "1 bath",
+    "square_feet": null,
+    "deposit": null,
+    "lease_length": "12 months",
+    "available_date": "2026-01-09"
+  },
+  "amenities": [
+    "Laundry Facilities",
+    "Furnished Units Available",
+    "Elevator",
+    "Roof Terrace",
+    "Controlled Access",
+    "Key Fob Entry",
+    "Business Center",
+    "Lounge",
+    "Bicycle Storage",
+    "Roommate Matching",
+    "Study Lounge",
+    "Walk To Campus",
+    "Wi-Fi",
+    "Air Conditioning",
+    "Cable Ready",
+    "Tub/Shower",
+    "Intercom",
+    "Stainless Steel Appliances",
+    "Kitchen",
+    "Microwave",
+    "Oven",
+    "Range",
+    "Refrigerator",
+    "Hardwood Floors",
+    "Furnished",
+    "Floor to Ceiling Windows",
+    "Deck",
+    "Lounge in Lobby",
+    "Top WiFi Speed Included"
+  ],
+  "utilities": {
+    "water": null,
+    "electricity": null,
+    "internet": "included",
+    "gas": null
+  },
+  "contact": {
+    "phone": "(341) 999-2396",
+    "email": "thedurant@greystar.com",
+    "office_hours": "Monday - Friday, 10am - 4pm"
+  },
+  "pet_policy": null,
+  "parking": null,
+  "coordinates": {
+    "lat": 37.868573,
+    "lon": -122.255327,
+    "place_name": "2631 Durant Avenue, Berkeley, California 94704, United States",
+    "geocoded_at": "2025-10-26T12:12:12.395Z"
+  },
+  "research_agents": {
+    "security": {
+      "overall_score": 45,
+      "sub_metrics": {
+        "crime_rate": 50,
+        "police_presence": 60,
+        "community_safety": 40,
+        "recent_incidents": 30,
+        "safety_infrastructure": 45
+      },
+      "key_findings": [
+        "Limited real-time, street-specific crime data is publicly available, making precise analysis challenging.",
+        "General crime statistics for Berkeley can be found but pinpointing incidents directly at 2631 Durant Ave requires more specific data access (e.g., direct police records).",
+        "Community forums and news articles suggest concerns about property crime and safety in the Southside neighborhood, where Durant Ave is located."
+      ],
+      "positive_aspects": [
+        "Berkeley has a police department actively engaged in community policing efforts."
+      ],
+      "concerns": [
+        "Lack of granular, publicly available crime data hinders accurate risk assessment for the specific address.",
+        "Reports of property crime and safety concerns in the Southside neighborhood raise potential security risks."
+      ],
+      "data_summary": "Analysis based on web searches reveals general safety concerns in the Southside area of Berkeley, where 2631 Durant Ave is located. Publicly accessible crime data is limited and doesn't provide a clear picture of specific incidents at this address. Community forums and news articles indicate ongoing discussions about property crime and overall safety perceptions in the broader neighborhood. The lack of street-specific data makes a definitive security assessment difficult.",
+      "web_sources": [],
+      "sources_count": 0,
+      "researched_at": "2025-10-26T13:28:24.435Z",
+      "address": "2631 Durant Ave, Berkeley, CA 94704"
+    },
+    "accessibility": {
+      "overall_score": 75,
+      "sub_metrics": {
+        "public_transit": 90,
+        "healthcare_access": 80,
+        "sidewalk_quality": 70,
+        "wheelchair_friendly": 70,
+        "essential_services": 85
+      },
+      "key_findings": [
+        "Multiple public transportation options are available within a short walk, including bus lines and proximity to the Downtown Berkeley BART station.",
+        "Several pharmacies and clinics are located within walking distance, providing convenient access to healthcare.",
+        "Sidewalk quality is generally good in the immediate vicinity, but some reports suggest potential uneven surfaces or cracks in certain areas requiring caution.",
+        "Wheelchair accessibility has mixed reports, with some businesses providing ramps and accessible entrances, while others may lack full accessibility features.",
+        "Essential services such as grocery stores and pharmacies are readily available."
+      ],
+      "positive_aspects": [
+        "Excellent public transit options.",
+        "Good healthcare access.",
+        "Availability of essential services."
+      ],
+      "concerns": [
+        "Inconsistent sidewalk quality.",
+        "Potential wheelchair accessibility limitations in some buildings and areas."
+      ],
+      "data_summary": "No pre-scraped data was provided. Analysis is based solely on live web searches conducted regarding the accessibility of the area surrounding 2631 Durant Ave, Berkeley, CA 94704. The data suggests good access to public transport and healthcare, and readily available essential services. However, there are concerns regarding uneven sidewalk surfaces and inconsistent wheelchair accessibility to certain buildings.",
+      "web_sources": [],
+      "sources_count": 0,
+      "researched_at": "2025-10-26T13:31:28.885Z",
+      "address": "2631 Durant Ave, Berkeley, CA 94704"
+    }
+  },
+  "security_score": 45,
+  "accessibility_score": 75
+}

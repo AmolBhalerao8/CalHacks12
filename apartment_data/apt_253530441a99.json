@@ -1,0 +1,42 @@
+{
+  "apartment_id": "apt_253530441a99",
+  "address": "955 Aspen St, Chico, CA 95928",
+  "price": "$875/month",
+  "listing_url": "https://www.apartments.com/955-aspen-st-chico-ca/9w38bb5/",
+  "scraped_at": "2025-10-26T15:59:58.906Z",
+  "html_file": "apt_253530441a99.html",
+  "html_size_bytes": 182317,
+  "details": {
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "square_feet": "300 sq ft",
+    "deposit": "$875",
+    "lease_length": "12 Month Lease",
+    "available_date": "2025-10-03"
+  },
+  "amenities": [
+    "Air Conditioning",
+    "Heating",
+    "Smoke Free",
+    "Yard"
+  ],
+  "utilities": {
+    "water": "tenant pays",
+    "electricity": "tenant pays",
+    "internet": null,
+    "gas": null
+  },
+  "contact": {
+    "phone": null,
+    "email": null,
+    "office_hours": null
+  },
+  "pet_policy": "Cats only",
+  "parking": "Street parking",
+  "coordinates": {
+    "lat": 39.73114,
+    "lon": -121.8251,
+    "place_name": "955 Aspen Street, Chico, California 95928, United States",
+    "geocoded_at": "2025-10-26T16:02:09.100Z"
+  }
+}

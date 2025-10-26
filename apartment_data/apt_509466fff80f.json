@@ -1,0 +1,52 @@
+{
+  "apartment_id": "apt_509466fff80f",
+  "address": "1421 N Cherry St, Chico, CA 95926",
+  "price": "$2,900/month",
+  "listing_url": "https://www.apartments.com/1421-n-cherry-st-chico-ca/qjdbrxw/",
+  "scraped_at": "2025-10-26T16:00:28.333Z",
+  "html_file": "apt_509466fff80f.html",
+  "html_size_bytes": 163369,
+  "details": {
+    "bedrooms": "4 bed",
+    "bathrooms": "2.5 bath",
+    "square_feet": "1,713 sq ft",
+    "deposit": "$2,900",
+    "lease_length": "12 months",
+    "available_date": "2025-11-01"
+  },
+  "amenities": [
+    "Washer/Dryer",
+    "Air Conditioning",
+    "Dishwasher",
+    "Hardwood Floors",
+    "Heating",
+    "Ceiling Fans",
+    "Smoke Free",
+    "Storage Space",
+    "Double Vanities",
+    "Tub/Shower",
+    "Granite Countertops",
+    "Kitchen",
+    "Instant Hot Water",
+    "Double Pane Windows"
+  ],
+  "utilities": {
+    "water": null,
+    "electricity": null,
+    "internet": null,
+    "gas": null
+  },
+  "contact": {
+    "phone": "(831) 400-5660",
+    "email": null,
+    "office_hours": null
+  },
+  "pet_policy": "No pets",
+  "parking": "Garage",
+  "coordinates": {
+    "lat": 39.73777,
+    "lon": -121.857723,
+    "place_name": "1421 North Cherry Street, Chico, California 95926, United States",
+    "geocoded_at": "2025-10-26T16:02:18.001Z"
+  }
+}

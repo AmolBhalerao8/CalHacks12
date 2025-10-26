@@ -1,0 +1,21 @@
+{
+  "apartment_id": "apt_4c478f7a477b",
+  "address": "821 W East Ave, Chico, CA 95926",
+  "price": "$1,295/month",
+  "listing_url": "https://www.apartments.com/eastwood-gardens-chico-ca/kbjl0xb/",
+  "scraped_at": "2025-10-26T15:38:16.807Z",
+  "html_file": "apt_4c478f7a477b.html",
+  "html_size_bytes": 265227,
+  "details": {},
+  "amenities": [],
+  "utilities": {},
+  "contact": {},
+  "pet_policy": null,
+  "parking": null,
+  "coordinates": {
+    "lat": 39.747659,
+    "lon": -121.87585,
+    "place_name": "821 West East Avenue, Chico, California 95926, United States",
+    "geocoded_at": "2025-10-26T16:01:50.550Z"
+  }
+}

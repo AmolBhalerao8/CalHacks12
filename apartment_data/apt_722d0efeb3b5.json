@@ -1,0 +1,15 @@
+{
+  "apartment_id": "apt_722d0efeb3b5",
+  "address": "1752 Shattuck Ave, Berkeley, CA 94709",
+  "price": "$1,475 - $8,250/month",
+  "listing_url": "https://www.apartments.com/panoramic-northside-berkeley-ca/gnh5ywx/",
+  "scraped_at": "2025-10-26T04:21:57.895Z",
+  "html_file": "apt_722d0efeb3b5.html",
+  "html_size_bytes": 441098,
+  "coordinates": {
+    "lat": 37.87542,
+    "lon": -122.269085,
+    "place_name": "1752 Shattuck Avenue, Berkeley, California 94709, United States",
+    "geocoded_at": "2025-10-26T12:12:15.943Z"
+  }
+}

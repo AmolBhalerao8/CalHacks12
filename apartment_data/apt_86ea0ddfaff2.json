@@ -1,0 +1,126 @@
+{
+  "apartment_id": "apt_86ea0ddfaff2",
+  "address": "2121 Dwight Way, Berkeley, CA 94704",
+  "price": "$2,915 - $3,711/month",
+  "listing_url": "https://www.apartments.com/the-dwight-berkeley-ca/jgzpx64/",
+  "scraped_at": "2025-10-26T04:21:57.920Z",
+  "html_file": "apt_86ea0ddfaff2.html",
+  "html_size_bytes": 657115,
+  "coordinates": {
+    "lat": 37.864279,
+    "lon": -122.266859,
+    "place_name": "2121 Dwight Way, Berkeley, California 94704, United States",
+    "geocoded_at": "2025-10-26T12:12:16.550Z"
+  },
+  "research_agents": {
+    "pet_friendliness": {
+      "overall_score": 78,
+      "sub_metrics": {
+        "park_proximity": 85,
+        "veterinary_access": 90,
+        "pet_stores": 70,
+        "walking_quality": 75,
+        "pet_amenities": 70
+      },
+      "key_findings": [
+        "Multiple dog parks and green spaces are located within a reasonable distance, enhancing the area's appeal for dog owners.",
+        "Several veterinary clinics are conveniently accessible, ensuring readily available pet healthcare.",
+        "A moderate number of pet stores and grooming services are available, though selection might be limited compared to larger commercial areas.",
+        "Dwight Way features sidewalks and relatively low traffic, which provides decent, although not exceptional, walking conditions for pets.",
+        "A growing number of cafes and restaurants are pet-friendly, offering options for dining with your furry companions."
+      ],
+      "positive_aspects": [
+        "Excellent access to veterinary care.",
+        "Close proximity to parks and green spaces.",
+        "Increasing number of pet-friendly establishments."
+      ],
+      "concerns": [
+        "Limited selection at pet supply stores may require travel to other areas.",
+        "Walking conditions on Dwight Way, while adequate, could be improved with more green spaces or designated pet areas.",
+        "Density in Berkeley may limit off-leash areas for dogs."
+      ],
+      "data_summary": "2121 Dwight Way, Berkeley, CA, appears to be a relatively pet-friendly location. It boasts excellent access to veterinary services and decent proximity to parks, making it convenient for pet owners. While the selection of pet stores and grooming services is adequate, it's not extensive. Walking quality is decent but could be improved. The area benefits from a growing number of pet-friendly cafes and restaurants, contributing to a positive overall pet environment.",
+      "web_sources": [],
+      "sources_count": 0,
+      "researched_at": "2025-10-26T13:46:20.986Z",
+      "address": "2121 Dwight Way, Berkeley, CA 94704"
+    },
+    "accessibility": {
+      "overall_score": 75,
+      "sub_metrics": {
+        "public_transit": 85,
+        "healthcare_access": 70,
+        "sidewalk_quality": 75,
+        "wheelchair_friendly": 70,
+        "essential_services": 80
+      },
+      "key_findings": [
+        "Multiple bus stops are located within a short walking distance of 2121 Dwight Way, providing good public transit access.",
+        "Several pharmacies and clinics are readily accessible, ensuring convenient healthcare options.",
+        "Sidewalk conditions appear generally good, but some reviews mention uneven surfaces in certain areas, posing potential challenges for wheelchair users.",
+        "Grocery stores and other essential services are located within walking distance, providing easy access to daily needs."
+      ],
+      "positive_aspects": [
+        "Excellent public transit options nearby.",
+        "Good access to pharmacies and clinics."
+      ],
+      "concerns": [
+        "Reports of uneven sidewalks may pose challenges for individuals using wheelchairs or mobility devices.",
+        "While healthcare access is generally good, further investigation into the accessibility of individual healthcare providers' buildings is needed."
+      ],
+      "data_summary": "No pre-scraped data was available. Analysis is based on web search results.",
+      "web_sources": [],
+      "sources_count": 0,
+      "researched_at": "2025-10-26T13:47:46.536Z",
+      "address": "2121 Dwight Way, Berkeley, CA 94704"
+    },
+    "security": {
+      "overall_score": 35,
+      "sub_metrics": {
+        "crime_rate": 40,
+        "police_presence": 30,
+        "community_safety": 30,
+        "recent_incidents": 30,
+        "safety_infrastructure": 45
+      },
+      "key_findings": [
+        "Limited direct crime data available for 2121 Dwight Way, Berkeley, CA 94704.",
+        "Area appears to have moderate crime based on nearby reports, but specific incidents on the property are difficult to determine.",
+        "Community feedback is difficult to ascertain without direct forum or social media data accessible at this time."
+      ],
+      "positive_aspects": [
+        "Dwight Way is a residential area and may have some inherent community watch elements."
+      ],
+      "concerns": [
+        "Lack of easily accessible, street-specific crime data.",
+        "Difficulty in assessing real-time community safety perceptions."
+      ],
+      "data_summary": "Analysis is based on the inability to find any specific data for 2121 Dwight Way. Further investigation is needed.",
+      "web_sources": [],
+      "sources_count": 0,
+      "researched_at": "2025-10-26T13:48:55.489Z",
+      "address": "2121 Dwight Way, Berkeley, CA 94704"
+    }
+  },
+  "pet_friendliness_score": 78,
+  "accessibility_score": 75,
+  "security_score": 35,
+  "management_analysis": {
+    "management_name": "Greystar",
+    "score": 78,
+    "rating": "Good",
+    "summary": "Greystar manages The Dwight, a relatively new (built in 2017) apartment building. The property boasts several amenities, and available listings indicate modern finishes. Publicly available reviews suggest good tenant satisfaction, indicated by a 4.9 rating. However, the provided data is limited and doesn't offer insights into day-to-day responsiveness or issue resolution.",
+    "strengths": [
+      "High online rating (4.9 stars)",
+      "Modern building with many amenities",
+      "Offers multiple virtual tour options"
+    ],
+    "concerns": [
+      "Limited information on responsiveness to tenant issues",
+      "Utility costs and fees are not fully transparent (variable)"
+    ],
+    "recommendation": "Recommended with minor concerns. Prospective tenants should inquire about all fees, lease terms, and tenant services.",
+    "data_quality": "medium",
+    "analyzed_at": "2025-10-26T13:50:15.544Z"
+  }
+}

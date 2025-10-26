@@ -1,0 +1,21 @@
+{
+  "apartment_id": "apt_fbb4a1de53d1",
+  "address": "815 Pomona Ave, Chico, CA 95928",
+  "price": "$710 - $2,980/month",
+  "listing_url": "https://www.apartments.com/pomona-west-student-apartments-chico-ca/vn444vf/",
+  "scraped_at": "2025-10-26T15:38:13.895Z",
+  "html_file": "apt_fbb4a1de53d1.html",
+  "html_size_bytes": 317454,
+  "details": {},
+  "amenities": [],
+  "utilities": {},
+  "contact": {},
+  "pet_policy": null,
+  "parking": null,
+  "coordinates": {
+    "lat": 39.717644,
+    "lon": -121.847128,
+    "place_name": "815 Pomona Avenue, Chico, California 95928, United States",
+    "geocoded_at": "2025-10-26T16:01:40.888Z"
+  }
+}

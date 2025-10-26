@@ -1,0 +1,148 @@
+{
+  "apartment_id": "apt_a345d094a7b9",
+  "address": "2650 Telegraph Ave, Berkeley, CA 94704",
+  "price": "$2,895 - $3,395/month",
+  "listing_url": "https://www.apartments.com/26fifty-berkeley-ca/gmls89w/",
+  "scraped_at": "2025-10-26T04:10:06.011Z",
+  "html_file": "apt_a345d094a7b9.html",
+  "html_size_bytes": 509566,
+  "details": {
+    "bedrooms": null,
+    "bathrooms": null,
+    "square_feet": null,
+    "deposit": null,
+    "lease_length": "12 months",
+    "available_date": null
+  },
+  "amenities": [
+    "Furnished Units Available",
+    "Elevator",
+    "Roof Terrace",
+    "Controlled Access",
+    "Package Service",
+    "Wi-Fi",
+    "Property Manager on Site",
+    "EV Charging",
+    "Lounge",
+    "Bicycle Storage",
+    "Sundeck",
+    "Grill",
+    "Study Lounge",
+    "Walk To Campus",
+    "Butterfly Key Entry System",
+    "Energy Efficient Lighting",
+    "Rooftop Deck with Grill Stations",
+    "In Unit Washer and Dryer",
+    "Keyless Entry",
+    "Bike Storage Room",
+    "Zoom Room",
+    "Green Building",
+    "Outdoor Patios in Select Units",
+    "Coffee Bar",
+    "High-Speed Internet",
+    "HVAC/Heating",
+    "Monthly Resident Events",
+    "High Speed Internet Access",
+    "Air Conditioning",
+    "Heating",
+    "Smoke Free",
+    "Dishwasher",
+    "Disposal",
+    "Ice Maker",
+    "Stainless Steel Appliances",
+    "Microwave",
+    "Oven",
+    "Refrigerator",
+    "Freezer",
+    "Quartz Countertops",
+    "Vinyl Flooring",
+    "Floor to Ceiling Windows",
+    "Patio",
+    "Deck",
+    "Washer/Dryer",
+    "Heating",
+    "Dishwasher",
+    "Disposal",
+    "Ice Maker"
+  ],
+  "utilities": {
+    "water": null,
+    "electricity": null,
+    "internet": "included",
+    "gas": null
+  },
+  "contact": {
+    "phone": "(707) 307-5492",
+    "email": null,
+    "office_hours": "Mon-Fri 8:30am - 5pm"
+  },
+  "pet_policy": "Pets allowed",
+  "parking": null,
+  "coordinates": {
+    "lat": 37.861539,
+    "lon": -122.259295,
+    "place_name": "2650 Telegraph Avenue, Berkeley, California 94704, United States",
+    "geocoded_at": "2025-10-26T12:12:09.459Z"
+  },
+  "research_agents": {
+    "security": {
+      "overall_score": 35,
+      "sub_metrics": {
+        "crime_rate": 40,
+        "police_presence": 30,
+        "community_safety": 35,
+        "recent_incidents": 30,
+        "safety_infrastructure": 40
+      },
+      "key_findings": [
+        "Recent news indicates an increase in burglaries and vehicle thefts in the Telegraph Avenue area of Berkeley.",
+        "Community forums highlight concerns about pedestrian safety due to traffic and lack of street lighting.",
+        "Limited real-time data makes it challenging to assess precise police response times at the specific address of 2650 Telegraph Ave."
+      ],
+      "positive_aspects": [
+        "Increased community awareness and discussions regarding safety issues may lead to proactive measures."
+      ],
+      "concerns": [
+        "The increase in property crimes such as burglaries and vehicle thefts raise immediate safety concerns.",
+        "Pedestrian safety issues due to traffic and lighting remain a significant concern."
+      ],
+      "data_summary": "Based on recent web searches, the area around 2650 Telegraph Ave, Berkeley, CA, is experiencing an uptick in property crimes like burglaries and vehicle thefts. Community discussions reveal concerns about pedestrian safety, especially regarding traffic and insufficient street lighting. Specific data on police response times and comprehensive street-specific security features is currently unavailable.",
+      "web_sources": [],
+      "sources_count": 0,
+      "researched_at": "2025-10-26T13:27:01.457Z",
+      "address": "2650 Telegraph Ave, Berkeley, CA 94704"
+    },
+    "accessibility": {
+      "overall_score": 75,
+      "sub_metrics": {
+        "public_transit": 90,
+        "healthcare_access": 80,
+        "sidewalk_quality": 70,
+        "wheelchair_friendly": 75,
+        "essential_services": 80
+      },
+      "key_findings": [
+        "Multiple bus stops are located within a short walking distance of 2650 Telegraph Ave.",
+        "Several clinics and pharmacies are present within walking distance, enhancing healthcare accessibility.",
+        "While some sidewalks are generally accessible, reviews indicate occasional uneven surfaces or obstacles.",
+        "Grocery stores and pharmacies are conveniently located nearby, providing easy access to essential services."
+      ],
+      "positive_aspects": [
+        "Excellent public transit options due to proximity to bus lines.",
+        "Good access to healthcare services with several clinics and pharmacies in the vicinity.",
+        "Essential services readily available nearby."
+      ],
+      "concerns": [
+        "Sidewalk conditions might present challenges for wheelchair users in some areas due to reported unevenness or obstacles. Further investigation into specific routes is recommended.",
+        "Lack of detailed accessibility information readily available for specific businesses at that address."
+      ],
+      "data_summary": "Analysis based on real-time web search results. Pre-scraped data unavailable.",
+      "web_sources": [],
+      "sources_count": 0,
+      "researched_at": "2025-10-26T13:30:13.140Z",
+      "address": "2650 Telegraph Ave, Berkeley, CA 94704"
+    }
+  },
+  "security_score": 35,
+  "accessibility_score": 75
+}

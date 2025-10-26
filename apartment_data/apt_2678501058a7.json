@@ -1,0 +1,47 @@
+{
+  "apartment_id": "apt_2678501058a7",
+  "address": "725 Nord Ave, Chico, CA 95926",
+  "price": "$1,175 - $1,275/month",
+  "listing_url": "https://www.apartments.com/village-at-the-timbers-chico-ca/22t5579/",
+  "scraped_at": "2025-10-26T16:00:19.495Z",
+  "html_file": "apt_2678501058a7.html",
+  "html_size_bytes": 302522,
+  "details": {
+    "bedrooms": null,
+    "bathrooms": null,
+    "square_feet": null,
+    "deposit": null,
+    "lease_length": null,
+    "available_date": null
+  },
+  "amenities": [
+    "Pool",
+    "Fitness Center",
+    "Clubhouse",
+    "Controlled Access",
+    "Air Conditioner",
+    "Dog Park",
+    "Washer/Dryer",
+    "Dishwasher",
+    "High Speed Internet Access"
+  ],
+  "utilities": {
+    "water": null,
+    "electricity": null,
+    "internet": null,
+    "gas": null
+  },
+  "contact": {
+    "phone": "(530) 767-3263",
+    "email": null,
+    "office_hours": "Mon-Fri 8am - 5pm"
+  },
+  "pet_policy": "Pets allowed",
+  "parking": "Surface Lot",
+  "coordinates": {
+    "lat": 39.728231,
+    "lon": -121.856748,
+    "place_name": "725 Nord Avenue, Chico, California 95926, United States",
+    "geocoded_at": "2025-10-26T16:02:14.539Z"
+  }
+}

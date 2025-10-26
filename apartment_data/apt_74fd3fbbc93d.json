@@ -1,0 +1,21 @@
+{
+  "apartment_id": "apt_74fd3fbbc93d",
+  "address": "1353 Nord Ave Unit 1353 Nord Avenue Chico Ca, Chico, CA 95926",
+  "price": "$1,700/month",
+  "listing_url": "https://www.apartments.com/1353-nord-ave-chico-ca-unit-1353-nord-avenue-chico-ca/q06hh5w/",
+  "scraped_at": "2025-10-26T16:00:30.137Z",
+  "html_file": "apt_74fd3fbbc93d.html",
+  "html_size_bytes": 168686,
+  "details": {},
+  "amenities": [],
+  "utilities": {},
+  "contact": {},
+  "pet_policy": null,
+  "parking": null,
+  "coordinates": {
+    "lat": 39.747566,
+    "lon": -121.842403,
+    "place_name": "Chico, California 95926, United States",
+    "geocoded_at": "2025-10-26T16:02:18.728Z"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "apartment_id": "apt_3684362be06b",
+  "address": "1111 8th Street\nChico, CA 95928",
+  "price": "N/A",
+  "listing_url": "https://www.chicostudentapartments.com/apartments/ca/chico/1111-8th-street-lp?rcstdid=MzI%3d-GJOvflXLv8M%3d",
+  "scraped_at": "2025-10-26T15:38:22.212Z",
+  "html_file": "apt_3684362be06b.html",
+  "html_size_bytes": 145532,
+  "details": {
+    "bedrooms": null,
+    "bathrooms": null,
+    "square_feet": null,
+    "deposit": null,
+    "lease_length": null,
+    "available_date": null
+  },
+  "amenities": [
+    "En-suite bathrooms in each room",
+    "Individual heating/cooling in each room",
+    "In-unit washer and dryer",
+    "Flat screen TVs in living room and bedrooms",
+    "Attached garage in three bedroom townhomes"
+  ],
+  "utilities": {
+    "water": null,
+    "electricity": null,
+    "internet": "WI-FI & WIRED INTERNET IN EVERY ROOM",
+    "gas": null
+  },
+  "contact": {
+    "phone": "(530) 879-9222",
+    "email": null,
+    "office_hours": "Monday - Friday: 8 AM - 5 PM"
+  },
+  "pet_policy": "PET FRIENDLY COMMUNITY",
+  "parking": null
+}

@@ -1,0 +1,15 @@
+{
+  "apartment_id": "apt_2ca79c82c858",
+  "address": "2437 Piedmont Ave, Berkeley, CA 94704",
+  "price": "$6,400/month",
+  "listing_url": "https://www.apartments.com/piedmont-palace-berkeley-ca/v4ypllg/",
+  "scraped_at": "2025-10-26T04:21:57.940Z",
+  "html_file": "apt_2ca79c82c858.html",
+  "html_size_bytes": 322427,
+  "coordinates": {
+    "lat": 37.866502,
+    "lon": -122.25126,
+    "place_name": "2437 Piedmont Avenue, Berkeley, California 94704, United States",
+    "geocoded_at": "2025-10-26T12:12:21.834Z"
+  }
+}

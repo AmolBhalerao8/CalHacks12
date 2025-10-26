@@ -1,0 +1,43 @@
+{
+  "apartment_id": "apt_1570017cff4f",
+  "address": "2230 Dwight Way, Berkeley, CA 94704",
+  "price": "$3,000 - $4,200/mo",
+  "listing_url": "https://www.trulia.com/building/2230-dwight-way-2230-dwight-way-berkeley-ca-94704-1004293016",
+  "scraped_at": "2025-10-26T04:30:28.668Z",
+  "html_file": "apt_1570017cff4f.html",
+  "html_size_bytes": 561613,
+  "details": {
+    "bedrooms": "2 bed",
+    "bathrooms": "1-1.5 bath",
+    "square_feet": "640-735 sqft",
+    "deposit": "$2,500",
+    "lease_length": null,
+    "available_date": null
+  },
+  "amenities": [
+    "Elevator",
+    "Laundry Facilities",
+    "Dishwasher",
+    "Gated Entry",
+    "Refrigerator"
+  ],
+  "utilities": {
+    "water": "included",
+    "electricity": "tenant pays",
+    "internet": "tenant pays",
+    "gas": "tenant pays"
+  },
+  "contact": {
+    "phone": "(510) 737-0602",
+    "email": null,
+    "office_hours": "Mon-Fri 8:00am to 5:00pm"
+  },
+  "pet_policy": "No pets",
+  "parking": "Contact Manager",
+  "coordinates": {
+    "lat": 37.864212,
+    "lon": -122.263547,
+    "place_name": "2230 Dwight Way, Berkeley, California 94704, United States",
+    "geocoded_at": "2025-10-26T12:12:28.265Z"
+  }
+}

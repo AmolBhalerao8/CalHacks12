@@ -1,0 +1,21 @@
+{
+  "apartment_id": "apt_8787b77660d9",
+  "address": "920 W 4th Ave, Chico, CA 95926",
+  "price": "$1,020 - $1,490/month",
+  "listing_url": "https://www.apartments.com/westpark-plaza-chico-ca/z5mm8rz/",
+  "scraped_at": "2025-10-26T15:38:14.300Z",
+  "html_file": "apt_8787b77660d9.html",
+  "html_size_bytes": 292599,
+  "details": {},
+  "amenities": [],
+  "utilities": {},
+  "contact": {},
+  "pet_policy": null,
+  "parking": null,
+  "coordinates": {
+    "lat": 39.735714,
+    "lon": -121.860821,
+    "place_name": "920 West 4th Avenue, Chico, California 95926, United States",
+    "geocoded_at": "2025-10-26T16:01:42.353Z"
+  }
+}

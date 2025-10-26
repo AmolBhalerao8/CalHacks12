@@ -1,0 +1,51 @@
+{
+  "apartment_id": "apt_d2be9436c696",
+  "address": "703 W 2nd Ave, Chico, CA 95926",
+  "price": "$1,895/month",
+  "listing_url": "https://www.apartments.com/4-lanterns-chico-ca/dp391kj/",
+  "scraped_at": "2025-10-26T16:00:15.821Z",
+  "html_file": "apt_d2be9436c696.html",
+  "html_size_bytes": 215150,
+  "details": {
+    "bedrooms": 4,
+    "bathrooms": 2,
+    "square_feet": 1200,
+    "deposit": "$1,800",
+    "lease_length": null,
+    "available_date": null
+  },
+  "amenities": [
+    "Air Conditioning",
+    "Heating",
+    "Ceiling Fans",
+    "Dishwasher",
+    "Disposal",
+    "Granite Countertops",
+    "Kitchen",
+    "Range",
+    "Refrigerator",
+    "Double Pane Windows",
+    "Laundry Facilities",
+    "Grill",
+    "Walk To Campus"
+  ],
+  "utilities": {
+    "water": "included",
+    "electricity": null,
+    "internet": null,
+    "gas": null
+  },
+  "contact": {
+    "phone": "(530) 513-5333",
+    "email": null,
+    "office_hours": "Monday - Sunday, 12am - 12am"
+  },
+  "pet_policy": "Cats only",
+  "parking": "Plenty of off-street parking",
+  "coordinates": {
+    "lat": 39.734745,
+    "lon": -121.855955,
+    "place_name": "703 West 2nd Avenue, Chico, California 95926, United States",
+    "geocoded_at": "2025-10-26T16:02:13.192Z"
+  }
+}

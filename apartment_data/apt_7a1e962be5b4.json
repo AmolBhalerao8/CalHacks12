@@ -1,0 +1,21 @@
+{
+  "apartment_id": "apt_7a1e962be5b4",
+  "address": "480 Manzanita Ave, Chico, CA 95926",
+  "price": "$1,345 - $1,600/month",
+  "listing_url": "https://www.apartments.com/480-manzanita-ave-chico-ca/fewvs8t/",
+  "scraped_at": "2025-10-26T15:38:17.037Z",
+  "html_file": "apt_7a1e962be5b4.html",
+  "html_size_bytes": 239909,
+  "details": {},
+  "amenities": [],
+  "utilities": {},
+  "contact": {},
+  "pet_policy": null,
+  "parking": null,
+  "coordinates": {
+    "lat": 39.756875,
+    "lon": -121.842708,
+    "place_name": "480 Manzanita Avenue, Chico, California 95926, United States",
+    "geocoded_at": "2025-10-26T16:01:51.232Z"
+  }
+}

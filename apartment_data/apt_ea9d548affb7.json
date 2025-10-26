@@ -1,0 +1,15 @@
+{
+  "apartment_id": "apt_ea9d548affb7",
+  "address": "2117 Haste Street #106, Berkeley, CA",
+  "price": "$1,537",
+  "listing_url": "https://www.northberkeleyproperties.com/nbp-2117-haste-street-106-roommate/",
+  "scraped_at": "2025-10-26T04:21:57.971Z",
+  "html_file": "apt_ea9d548affb7.html",
+  "html_size_bytes": 143004,
+  "coordinates": {
+    "lat": 37.86527,
+    "lon": -122.26654,
+    "place_name": "2117 Haste Street, Berkeley, California 94704, United States",
+    "geocoded_at": "2025-10-26T12:12:33.400Z"
+  }
+}

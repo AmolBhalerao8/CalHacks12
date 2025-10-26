@@ -1,0 +1,15 @@
+{
+  "apartment_id": "apt_9afa80c03f77",
+  "address": "6401 Shellmound St, Emeryville, CA 94608",
+  "price": "$2,009 - $3,437/month",
+  "listing_url": "https://www.apartments.com/artistry-emeryville-emeryville-ca/e4fer8q/",
+  "scraped_at": "2025-10-26T04:21:57.937Z",
+  "html_file": "apt_9afa80c03f77.html",
+  "html_size_bytes": 614494,
+  "coordinates": {
+    "lat": 37.844154,
+    "lon": -122.294179,
+    "place_name": "6401 Shellmound Street, Emeryville, California 94608, United States",
+    "geocoded_at": "2025-10-26T12:12:31.785Z"
+  }
+}

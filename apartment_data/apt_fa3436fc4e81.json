@@ -1,0 +1,100 @@
+{
+  "apartment_id": "apt_fa3436fc4e81",
+  "address": "2300 Bowditch St, Berkeley, CA 94704",
+  "price": "$1,200 - $4,449/month",
+  "listing_url": "https://www.apartments.com/hub-bancroft-berkeley-ca/k5qr2q8/",
+  "scraped_at": "2025-10-26T04:21:57.892Z",
+  "html_file": "apt_fa3436fc4e81.html",
+  "html_size_bytes": 818483,
+  "details": {
+    "bedrooms": null,
+    "bathrooms": null,
+    "square_feet": null,
+    "deposit": null,
+    "lease_length": null,
+    "available_date": null
+  },
+  "amenities": [],
+  "utilities": {
+    "water": null,
+    "electricity": null,
+    "internet": null,
+    "gas": null
+  },
+  "contact": {
+    "phone": "(510) 372-0559",
+    "email": null,
+    "office_hours": "Monday - Friday, 10am - 6pm\nSaturday, 10am - 5pm\nSunday, Closed"
+  },
+  "pet_policy": null,
+  "parking": null,
+  "coordinates": {
+    "lat": 37.868729,
+    "lon": -122.25702,
+    "place_name": "2300 Bowditch Street, Berkeley, California 94704, United States",
+    "geocoded_at": "2025-10-26T12:12:12.984Z"
+  },
+  "research_agents": {
+    "security": {
+      "overall_score": 35,
+      "sub_metrics": {
+        "crime_rate": 40,
+        "police_presence": 30,
+        "community_safety": 30,
+        "recent_incidents": 25,
+        "safety_infrastructure": 50
+      },
+      "key_findings": [
+        "Crime statistics for 2300 Bowditch St are difficult to pinpoint precisely due to limited direct reporting at that address, necessitating analysis of the surrounding area in Berkeley, CA.",
+        "Reports from online crime mapping services show general crime activity in the South Berkeley area, but specific incidents near 2300 Bowditch are not explicitly detailed in initial searches.",
+        "Community forums and neighborhood watch groups discussing safety near the Bowditch area indicate concerns regarding property crime and petty theft."
+      ],
+      "positive_aspects": [
+        "The presence of student housing and proximity to UC Berkeley may contribute to increased foot traffic during certain times of the day and week, potentially acting as a deterrent to crime."
+      ],
+      "concerns": [
+        "The lack of specific crime data for 2300 Bowditch St limits a comprehensive assessment of the immediate risks.",
+        "General crime trends in South Berkeley, potentially including petty theft and property crimes, might affect the area around 2300 Bowditch St.",
+        "Limited information about dedicated security measures or infrastructure specifically at 2300 Bowditch St raises questions about its vulnerability."
+      ],
+      "data_summary": "Based on the limited information directly available, a comprehensive security profile for 2300 Bowditch St is challenging. General trends in the South Berkeley area point to property crime concerns, but specific data for the immediate vicinity remains scarce. Further investigation into local police reports and community forums is needed.",
+      "web_sources": [],
+      "sources_count": 0,
+      "researched_at": "2025-10-26T13:28:39.985Z",
+      "address": "2300 Bowditch St, Berkeley, CA 94704"
+    },
+    "accessibility": {
+      "overall_score": 75,
+      "sub_metrics": {
+        "public_transit": 90,
+        "healthcare_access": 80,
+        "sidewalk_quality": 70,
+        "wheelchair_friendly": 70,
+        "essential_services": 85
+      },
+      "key_findings": [
+        "Multiple bus stops are within a short walk of 2300 Bowditch St, providing good public transit options.",
+        "Several clinics and pharmacies are located within walking distance, offering convenient access to healthcare.",
+        "Sidewalk quality in the immediate vicinity appears to be generally good, though some sections may have minor issues.",
+        "Wheelchair accessibility reviews suggest mixed experiences; some businesses are easily accessible, while others may present challenges.",
+        "Essential services such as grocery stores and pharmacies are readily accessible, enhancing the convenience of the location."
+      ],
+      "positive_aspects": [
+        "Excellent public transportation access with multiple bus lines nearby.",
+        "Proximity to healthcare facilities, including clinics and pharmacies.",
+        "Availability of essential services like grocery stores within walking distance."
+      ],
+      "concerns": [
+        "Wheelchair accessibility may vary depending on the specific business or building.",
+        "Sidewalk conditions may present some challenges in certain areas."
+      ],
+      "data_summary": "Based on web searches, 2300 Bowditch St benefits from good public transit options, healthcare access, and essential services. However, wheelchair accessibility is variable, and sidewalk quality may present some minor challenges in certain locations.",
+      "web_sources": [],
+      "sources_count": 0,
+      "researched_at": "2025-10-26T13:31:44.232Z",
+      "address": "2300 Bowditch St, Berkeley, CA 94704"
+    }
+  },
+  "security_score": 35,
+  "accessibility_score": 75
+}

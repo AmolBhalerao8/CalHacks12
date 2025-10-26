@@ -1,0 +1,42 @@
+{
+  "apartment_id": "apt_c6de5f645858",
+  "address": "626 W 1st Ave, Chico, CA 95926",
+  "price": "$1,175/month",
+  "listing_url": "https://www.apartments.com/626-w-1st-ave-chico-ca/dvbr2kh/",
+  "scraped_at": "2025-10-26T16:00:13.647Z",
+  "html_file": "apt_c6de5f645858.html",
+  "html_size_bytes": 236313,
+  "details": {
+    "bedrooms": 2,
+    "bathrooms": 1.5,
+    "square_feet": 900,
+    "deposit": "$1,100",
+    "lease_length": null,
+    "available_date": null
+  },
+  "amenities": [
+    "Air Conditioning",
+    "Range",
+    "Refrigerator",
+    "Walk To Campus"
+  ],
+  "utilities": {
+    "water": "included",
+    "electricity": "tenant pays",
+    "internet": "tenant pays",
+    "gas": "tenant pays"
+  },
+  "contact": {
+    "phone": "(530) 767-3708",
+    "email": null,
+    "office_hours": "Monday - Sunday, 12am - 12am"
+  },
+  "pet_policy": "No pets",
+  "parking": "Surface Lot",
+  "coordinates": {
+    "lat": 39.734638,
+    "lon": -121.854602,
+    "place_name": "626 West 1st Avenue, Chico, California 95926, United States",
+    "geocoded_at": "2025-10-26T16:02:12.496Z"
+  }
+}

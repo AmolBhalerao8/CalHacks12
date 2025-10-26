@@ -1,0 +1,21 @@
+{
+  "apartment_id": "apt_c0af63fad8ef",
+  "address": "279 Rio Lindo Ave, Chico, CA 95926",
+  "price": "$1,395 - $1,495/month",
+  "listing_url": "https://www.apartments.com/rio-townhouses-chico-ca/qe7neqw/",
+  "scraped_at": "2025-10-26T15:38:16.609Z",
+  "html_file": "apt_c0af63fad8ef.html",
+  "html_size_bytes": 278320,
+  "details": {},
+  "amenities": [],
+  "utilities": {},
+  "contact": {},
+  "pet_policy": null,
+  "parking": null,
+  "coordinates": {
+    "lat": 39.753893,
+    "lon": -121.854218,
+    "place_name": "279 Rio Lindo Avenue, Chico, California 95926, United States",
+    "geocoded_at": "2025-10-26T16:01:49.875Z"
+  }
+}

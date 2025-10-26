@@ -1,0 +1,47 @@
+{
+  "apartment_id": "apt_0a49ac40eaa1",
+  "address": "635 W 2nd Ave, Chico, CA 95926",
+  "price": "N/A",
+  "listing_url": "https://www.apartments.com/hidden-view-chico-ca/n6zde2p/",
+  "scraped_at": "2025-10-26T16:00:17.630Z",
+  "html_file": "apt_0a49ac40eaa1.html",
+  "html_size_bytes": 235394,
+  "details": {
+    "bedrooms": "3 - 5",
+    "bathrooms": "1 - 3",
+    "square_feet": "1,000",
+    "deposit": null,
+    "lease_length": null,
+    "available_date": null
+  },
+  "amenities": [
+    "Dishwasher",
+    "Microwave",
+    "Range",
+    "Refrigerator",
+    "Trash Service",
+    "Bike Racks",
+    "Landscaping Service",
+    "Water & Sewer Service",
+    "Off Street Parking"
+  ],
+  "utilities": {
+    "water": "included",
+    "electricity": null,
+    "internet": null,
+    "gas": null
+  },
+  "contact": {
+    "phone": "(530) 815-0554",
+    "email": null,
+    "office_hours": "Monday - Sunday, 12am - 12am"
+  },
+  "pet_policy": null,
+  "parking": "Off Street Parking",
+  "coordinates": {
+    "lat": 39.73502,
+    "lon": -121.855203,
+    "place_name": "635 West 2nd Avenue, Chico, California 95926, United States",
+    "geocoded_at": "2025-10-26T16:02:13.857Z"
+  }
+}

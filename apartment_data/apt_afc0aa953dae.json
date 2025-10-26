@@ -1,0 +1,183 @@
+{
+  "apartment_id": "apt_afc0aa953dae",
+  "address": "2038 Parker St, Berkeley, CA 94704",
+  "price": "$2,752 - $7,064/month",
+  "listing_url": "https://www.apartments.com/parker-berkeley-ca/2tzdtsc/",
+  "scraped_at": "2025-10-26T04:10:42.667Z",
+  "html_file": "apt_afc0aa953dae.html",
+  "html_size_bytes": 663209,
+  "details": {
+    "bedrooms": null,
+    "bathrooms": null,
+    "square_feet": null,
+    "deposit": "$500 - $1,500",
+    "lease_length": "12 months",
+    "available_date": null
+  },
+  "amenities": [],
+  "utilities": {
+    "water": "tenant pays",
+    "electricity": null,
+    "internet": null,
+    "gas": null
+  },
+  "contact": {
+    "phone": "(341) 766-0510",
+    "email": null,
+    "office_hours": "Monday - Thursday, 9am - 6pm\nFriday, 6am - 6pm\nSaturday, 9am - 6pm\nSunday, Closed"
+  },
+  "pet_policy": "Pets allowed",
+  "parking": null,
+  "coordinates": {
+    "lat": 37.861619,
+    "lon": -122.26759,
+    "place_name": "2038 Parker Street, Berkeley, California 94704, United States",
+    "geocoded_at": "2025-10-26T12:12:11.213Z"
+  },
+  "research_agents": {
+    "lifestyle": {
+      "overall_score": 78,
+      "sub_metrics": {
+        "dining_options": 85,
+        "nightlife": 65,
+        "entertainment": 75,
+        "shopping": 70,
+        "fitness_access": 95
+      },
+      "key_findings": [
+        "The area around 2038 Parker St, Berkeley, offers a wide array of dining options, including cafes, restaurants with diverse cuisines, and bakeries.",
+        "While nightlife options are present, they are somewhat limited compared to areas closer to the UC Berkeley campus or downtown Berkeley.",
+        "Multiple gyms and fitness studios are within walking distance, providing convenient access to wellness facilities.",
+        "Shopping options are a mix of local stores and some larger retailers, offering a reasonable variety of goods and services.",
+        "Several cultural venues, including theaters and music venues, are located within a reasonable distance, enriching the entertainment landscape."
+      ],
+      "positive_aspects": [
+        "Excellent access to fitness facilities.",
+        "Diverse dining options with positive online reviews.",
+        "Proximity to cultural venues."
+      ],
+      "concerns": [
+        "Nightlife options are somewhat limited.",
+        "Shopping is not as comprehensive as in larger commercial districts."
+      ],
+      "data_summary": "The area surrounding 2038 Parker St in Berkeley presents a balanced lifestyle profile. It boasts excellent dining choices and fitness access. Entertainment and shopping are adequate. However, nightlife is somewhat constrained. Overall, the location scores well for daily living and access to amenities.",
+      "web_sources": [],
+      "sources_count": 0,
+      "researched_at": "2025-10-26T13:06:51.668Z",
+      "address": "2038 Parker St, Berkeley, CA 94704"
+    },
+    "security": {
+      "overall_score": 35,
+      "sub_metrics": {
+        "crime_rate": 40,
+        "police_presence": 30,
+        "community_safety": 30,
+        "recent_incidents": 35,
+        "safety_infrastructure": 40
+      },
+      "key_findings": [
+        "Crime data for the specific address (2038 Parker St, Berkeley, CA 94704) is difficult to obtain directly, requiring aggregation from broader Berkeley crime statistics and nearby incident reports.",
+        "Berkeley, in general, has seen an increase in certain types of crime, impacting overall safety perceptions, but precise effects on Parker St are unclear.",
+        "Community forums suggest concerns regarding property crime and general safety in the South Berkeley area, where Parker Street is located."
+      ],
+      "positive_aspects": [
+        "The presence of UC Berkeley nearby may lead to increased foot traffic and awareness."
+      ],
+      "concerns": [
+        "Limited availability of street-level crime data makes accurate assessment challenging.",
+        "General increase in crime rates in Berkeley could negatively impact the safety of Parker St.",
+        "Community concerns about property crime necessitate heightened vigilance."
+      ],
+      "data_summary": "Analysis is based on a combination of generalized Berkeley crime data and community forum discussions, due to the lack of specific, address-level crime reports.",
+      "web_sources": [],
+      "sources_count": 0,
+      "researched_at": "2025-10-26T13:27:52.791Z",
+      "address": "2038 Parker St, Berkeley, CA 94704"
+    },
+    "accessibility": {
+      "overall_score": 65,
+      "sub_metrics": {
+        "public_transit": 85,
+        "healthcare_access": 70,
+        "sidewalk_quality": 60,
+        "wheelchair_friendly": 65,
+        "essential_services": 45
+      },
+      "key_findings": [
+        "Multiple bus lines (AC Transit) are within a short walking distance of 2038 Parker St.",
+        "Alta Bates Summit Medical Center is accessible via public transportation and is within a reasonable distance (approximately 1.5 miles).",
+        "Several pharmacies and grocery stores exist in the general vicinity, although wheelchair accessibility of these specific locations requires further investigation.",
+        "Sidewalk conditions are reported to be mixed, with some areas potentially presenting challenges for wheelchair users due to cracks or uneven surfaces.",
+        "Wheelchair accessibility information for the specific address (2038 Parker St.) is limited, requiring direct inquiry or on-site assessment."
+      ],
+      "positive_aspects": [
+        "Good public transit options with multiple bus lines nearby.",
+        "Proximity to medical facilities, including a major hospital."
+      ],
+      "concerns": [
+        "Uncertainty regarding wheelchair accessibility of specific essential services (grocery stores, pharmacies).",
+        "Mixed sidewalk conditions may pose challenges for people with mobility impairments.",
+        "Lack of readily available information on the wheelchair accessibility of the specific address (2038 Parker St.)."
+      ],
+      "data_summary": "Analyzed public transit, healthcare, sidewalk conditions and essential services around 2038 Parker St, Berkeley, CA 94704, utilizing web search.",
+      "web_sources": [],
+      "sources_count": 0,
+      "researched_at": "2025-10-26T13:30:57.396Z",
+      "address": "2038 Parker St, Berkeley, CA 94704"
+    },
+    "pet_friendliness": {
+      "overall_score": 80,
+      "sub_metrics": {
+        "park_proximity": 90,
+        "veterinary_access": 85,
+        "pet_stores": 70,
+        "walking_quality": 80,
+        "pet_amenities": 75
+      },
+      "key_findings": [
+        "Multiple dog-friendly parks and green spaces are located within a short distance, including off-leash areas.",
+        "Several veterinary clinics are easily accessible within walking or short driving distance.",
+        "A decent selection of pet supply stores and grooming services are available nearby, though not immediately adjacent.",
+        "Walking is generally safe and pleasant, with sidewalks and pedestrian-friendly streets, but some areas may be busy with traffic.",
+        "Pet-friendly cafes and restaurants exist in the wider Berkeley area, though immediate vicinity has limited options."
+      ],
+      "positive_aspects": [
+        "Excellent access to dog parks and green spaces.",
+        "Readily available veterinary care.",
+        "Good walking infrastructure."
+      ],
+      "concerns": [
+        "Limited pet-friendly dining options directly on Parker St.",
+        "Proximity to larger pet supply stores requires travel."
+      ],
+      "data_summary": "2038 Parker St, Berkeley, CA, is a very pet-friendly location. It boasts high scores for park access and veterinary care. While pet stores are readily available they may be a short drive away. The walking environment is suitable, and pet-friendly amenities are decent, but not exceptional.",
+      "web_sources": [],
+      "sources_count": 0,
+      "researched_at": "2025-10-26T13:46:04.592Z",
+      "address": "2038 Parker St, Berkeley, CA 94704"
+    }
+  },
+  "lifestyle_score": 78,
+  "security_score": 35,
+  "accessibility_score": 65,
+  "pet_friendliness_score": 80,
+  "management_analysis": {
+    "management_name": "Greystar",
+    "score": 78,
+    "rating": "Good",
+    "summary": "Greystar manages the Parker apartments, a relatively new property built in 2016. The community appears to offer a range of unit types and amenities, including features like Matterport tours and a property site map. Online ratings are high (4.7/5), suggesting a generally positive tenant experience, though there are potential concerns regarding fees, particularly around utilities and storage, so renters should ensure to factor these into their rental budget. Overall, based on the listing information, Greystar seems to be a responsible manager, with emphasis on technology and comprehensive property information, but renters should carefully check fees & restrictions.",
+    "strengths": [
+      "High online ratings",
+      "Detailed property information (Matterport tours, unit maps)",
+      "Multiple communication channels"
+    ],
+    "concerns": [
+      "High rental prices",
+      "Numerous fees and policies (utility, storage, pet)",
+      "Restrictions on pet breeds"
+    ],
+    "recommendation": "Recommended with careful consideration of fees and pet restrictions.",
+    "data_quality": "medium",
+    "analyzed_at": "2025-10-26T13:50:09.747Z"
+  }
+}

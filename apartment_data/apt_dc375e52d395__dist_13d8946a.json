@@ -1,0 +1,10 @@
+{
+  "distance": {
+    "distanceMeters": 1998.232,
+    "distanceMiles": 1.241643416072,
+    "durationMinutes": 24,
+    "distanceFormatted": "1.24 miles",
+    "durationFormatted": "24 min walk",
+    "method": "walking_route"
+  }
+}

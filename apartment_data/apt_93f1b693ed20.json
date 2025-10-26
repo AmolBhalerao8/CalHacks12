@@ -1,0 +1,21 @@
+{
+  "apartment_id": "apt_93f1b693ed20",
+  "address": "815 Pomona Ave, Chico, CA 95928",
+  "price": "$2580 - $2980/month",
+  "listing_url": "https://www.rentcollegepads.com/city/chico-ca/listings/pomona-west-47780",
+  "scraped_at": "2025-10-26T15:38:20.469Z",
+  "html_file": "apt_93f1b693ed20.html",
+  "html_size_bytes": 292976,
+  "details": {},
+  "amenities": [],
+  "utilities": {},
+  "contact": {},
+  "pet_policy": null,
+  "parking": null,
+  "coordinates": {
+    "lat": 39.717644,
+    "lon": -121.847128,
+    "place_name": "815 Pomona Avenue, Chico, California 95928, United States",
+    "geocoded_at": "2025-10-26T16:02:03.296Z"
+  }
+}

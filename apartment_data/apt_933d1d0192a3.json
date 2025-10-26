@@ -1,0 +1,46 @@
+{
+  "apartment_id": "apt_933d1d0192a3",
+  "address": "K Street Flats | 2020 Kittredge St #126, Berkeley, CA 94704",
+  "price": "$2,778 - $3,346/mo",
+  "listing_url": "https://www.trulia.com/building/k-street-flats-2020-kittredge-st-berkeley-ca-94704-1001579774",
+  "scraped_at": "2025-10-26T04:30:28.657Z",
+  "html_file": "apt_933d1d0192a3.html",
+  "html_size_bytes": 802397,
+  "details": {
+    "bedrooms": null,
+    "bathrooms": 1,
+    "square_feet": null,
+    "deposit": null,
+    "lease_length": null,
+    "available_date": null
+  },
+  "amenities": [
+    "Elevator",
+    "Fitness Center",
+    "Club House",
+    "Barbeque Area",
+    "Lawn",
+    "Bicycle Storage",
+    "Controlled access",
+    "Night Patrol"
+  ],
+  "utilities": {
+    "water": null,
+    "electricity": null,
+    "internet": null,
+    "gas": null
+  },
+  "contact": {
+    "phone": "(510) 781-9796",
+    "email": null,
+    "office_hours": "Mon-Fri 9:00am to 5:00pm"
+  },
+  "pet_policy": "Pets allowed",
+  "parking": "Garage",
+  "coordinates": {
+    "lat": 37.868112,
+    "lon": -122.269488,
+    "place_name": "2020 Kittredge Street, Berkeley, California 94704, United States",
+    "geocoded_at": "2025-10-26T12:12:26.514Z"
+  }
+}

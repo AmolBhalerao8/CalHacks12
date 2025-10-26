@@ -1,0 +1,21 @@
+{
+  "apartment_id": "apt_6d5ab335974b",
+  "address": "2770 Eaton Rd, Chico, CA 95973",
+  "price": "N/A",
+  "listing_url": "https://www.apartments.com/eastwood-court-apartments-chico-ca/ge2cvnw/",
+  "scraped_at": "2025-10-26T15:38:20.077Z",
+  "html_file": "apt_6d5ab335974b.html",
+  "html_size_bytes": 269282,
+  "details": {},
+  "amenities": [],
+  "utilities": {},
+  "contact": {},
+  "pet_policy": null,
+  "parking": null,
+  "coordinates": {
+    "lat": 39.768729,
+    "lon": -121.831117,
+    "place_name": "2770 Eaton Road, Chico, California 95973, United States",
+    "geocoded_at": "2025-10-26T16:02:01.504Z"
+  }
+}

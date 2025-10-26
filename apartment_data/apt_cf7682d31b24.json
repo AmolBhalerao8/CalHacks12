@@ -1,0 +1,21 @@
+{
+  "apartment_id": "apt_cf7682d31b24",
+  "address": "134 W Sacramento Ave, Chico, CA 95926, USA",
+  "price": "$1450/month",
+  "listing_url": "https://www.rentcollegepads.com/city/chico-ca/listings/134-w-sacramento-ave-49200",
+  "scraped_at": "2025-10-26T15:38:22.033Z",
+  "html_file": "apt_cf7682d31b24.html",
+  "html_size_bytes": 198452,
+  "details": {},
+  "amenities": [],
+  "utilities": {},
+  "contact": {},
+  "pet_policy": null,
+  "parking": null,
+  "coordinates": {
+    "lat": 39.736495,
+    "lon": -121.846245,
+    "place_name": "134 West Sacramento Avenue, Chico, California 95926, United States",
+    "geocoded_at": "2025-10-26T16:02:08.419Z"
+  }
+}

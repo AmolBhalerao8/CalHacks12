@@ -1,0 +1,44 @@
+{
+  "apartment_id": "apt_431d984431ad",
+  "address": "The Berkeley Place | 2067 University Ave #402, Berkeley, CA 94704",
+  "price": "$2,950 - $3,800/mo",
+  "listing_url": "https://www.trulia.com/building/the-berkeley-place-2067-university-ave-berkeley-ca-94704-2751554037",
+  "scraped_at": "2025-10-26T04:30:28.660Z",
+  "html_file": "apt_431d984431ad.html",
+  "html_size_bytes": 444864,
+  "details": {
+    "bedrooms": "1-2 Beds",
+    "bathrooms": "1 Bath",
+    "square_feet": "395-613 sqft",
+    "deposit": "$1,000",
+    "lease_length": "12 months",
+    "available_date": "2026-01-01"
+  },
+  "amenities": [
+    "Bicycle Storage",
+    "Barbeque Area",
+    "Dishwasher",
+    "Dryer",
+    "Refrigerator",
+    "Washer"
+  ],
+  "utilities": {
+    "water": "tenant pays",
+    "electricity": "tenant pays",
+    "internet": "included",
+    "gas": "tenant pays"
+  },
+  "contact": {
+    "phone": "(415) 949-3128",
+    "email": null,
+    "office_hours": null
+  },
+  "pet_policy": "Pets allowed",
+  "parking": null,
+  "coordinates": {
+    "lat": 37.8724,
+    "lon": -122.269158,
+    "place_name": "2067 University Avenue, Berkeley, California 94704, United States",
+    "geocoded_at": "2025-10-26T12:12:27.106Z"
+  }
+}

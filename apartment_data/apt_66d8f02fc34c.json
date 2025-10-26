@@ -1,0 +1,21 @@
+{
+  "apartment_id": "apt_66d8f02fc34c",
+  "address": "1143 N Cedar St, Chico, CA 95926",
+  "price": "N/A",
+  "listing_url": "https://www.apartments.com/cedar-park-apartments-chico-ca/dlkg21j/",
+  "scraped_at": "2025-10-26T15:38:14.101Z",
+  "html_file": "apt_66d8f02fc34c.html",
+  "html_size_bytes": 268954,
+  "details": {},
+  "amenities": [],
+  "utilities": {},
+  "contact": {},
+  "pet_policy": null,
+  "parking": null,
+  "coordinates": {
+    "lat": 39.733825,
+    "lon": -121.85887,
+    "place_name": "1143 North Cedar Street, Chico, California 95926, United States",
+    "geocoded_at": "2025-10-26T16:01:41.569Z"
+  }
+}

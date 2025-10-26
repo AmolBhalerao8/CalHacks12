@@ -1,0 +1,47 @@
+{
+  "apartment_id": "apt_a93a83e5b90f",
+  "address": "1125 W Sacramento Ave, Chico, CA 95926",
+  "price": "$1,550 - $1,900/month",
+  "listing_url": "https://www.apartments.com/graduate-gardens-chico-ca/lg0d2cd/",
+  "scraped_at": "2025-10-26T16:00:11.961Z",
+  "html_file": "apt_a93a83e5b90f.html",
+  "html_size_bytes": 248235,
+  "details": {
+    "bedrooms": null,
+    "bathrooms": null,
+    "square_feet": "1,450 sq ft",
+    "deposit": null,
+    "lease_length": null,
+    "available_date": "2025-06-25"
+  },
+  "amenities": [
+    "Air Conditioning",
+    "Dishwasher",
+    "Refrigerator",
+    "Disposal",
+    "Ceiling Fans",
+    "Range",
+    "Landscaping Service",
+    "Trash Service",
+    "Water & Sewer Service"
+  ],
+  "utilities": {
+    "water": "included",
+    "electricity": "tenant pays",
+    "internet": "tenant pays",
+    "gas": "tenant pays"
+  },
+  "contact": {
+    "phone": "(530) 767-3950",
+    "email": null,
+    "office_hours": "Monday - Sunday, 12am - 12am"
+  },
+  "pet_policy": "Pets allowed",
+  "parking": "Off Street Parking",
+  "coordinates": {
+    "lat": 39.730328,
+    "lon": -121.860852,
+    "place_name": "1125 West Sacramento Avenue, Chico, California 95926, United States",
+    "geocoded_at": "2025-10-26T16:02:11.809Z"
+  }
+}

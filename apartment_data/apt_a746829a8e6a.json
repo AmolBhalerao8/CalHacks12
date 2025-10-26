@@ -1,0 +1,21 @@
+{
+  "apartment_id": "apt_a746829a8e6a",
+  "address": "1740 Arcadian Ave, Chico, CA 95926",
+  "price": "$1,950 - $2,750/month",
+  "listing_url": "https://www.apartments.com/the-arcadian-chico-ca/9gflx46/",
+  "scraped_at": "2025-10-26T15:38:15.989Z",
+  "html_file": "apt_a746829a8e6a.html",
+  "html_size_bytes": 283669,
+  "details": {},
+  "amenities": [],
+  "utilities": {},
+  "contact": {},
+  "pet_policy": null,
+  "parking": null,
+  "coordinates": {
+    "lat": 39.743731,
+    "lon": -121.853673,
+    "place_name": "1740 Arcadian Avenue, Chico, California 95926, United States",
+    "geocoded_at": "2025-10-26T16:01:47.839Z"
+  }
+}

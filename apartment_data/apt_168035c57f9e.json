@@ -1,0 +1,42 @@
+{
+  "apartment_id": "apt_168035c57f9e",
+  "address": "2431 Ellsworth St, Berkeley, CA 94704",
+  "price": "$3,100/mo",
+  "listing_url": "https://www.trulia.com/building/2431-ellsworth-st-2431-ellsworth-st-berkeley-ca-94704-2750774576",
+  "scraped_at": "2025-10-26T04:30:28.674Z",
+  "html_file": "apt_168035c57f9e.html",
+  "html_size_bytes": 525534,
+  "details": {
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "square_feet": 625,
+    "deposit": null,
+    "lease_length": null,
+    "available_date": null
+  },
+  "amenities": [
+    "Laundry Facilities",
+    "Elevator",
+    "Refrigerator",
+    "Oven"
+  ],
+  "utilities": {
+    "water": "included",
+    "electricity": "tenant pays",
+    "internet": "tenant pays",
+    "gas": "tenant pays"
+  },
+  "contact": {
+    "phone": "(415) 532-8925",
+    "email": null,
+    "office_hours": "Mon - Fri 8:00am to 5:00pm"
+  },
+  "pet_policy": "No pets",
+  "parking": "Contact Manager",
+  "coordinates": {
+    "lat": 37.865075,
+    "lon": -122.262745,
+    "place_name": "2431 Ellsworth Street, Berkeley, California 94704, United States",
+    "geocoded_at": "2025-10-26T12:12:29.376Z"
+  }
+}

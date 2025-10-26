@@ -1,0 +1,21 @@
+{
+  "apartment_id": "apt_f501fecc764c",
+  "address": "2833 Eaton Rd, Chico, CA 95973",
+  "price": "$1,650 - $2,523/month",
+  "listing_url": "https://www.apartments.com/eaton-ranch-apartments-chico-ca/trdse5b/",
+  "scraped_at": "2025-10-26T15:38:14.745Z",
+  "html_file": "apt_f501fecc764c.html",
+  "html_size_bytes": 468264,
+  "details": {},
+  "amenities": [],
+  "utilities": {},
+  "contact": {},
+  "pet_policy": null,
+  "parking": null,
+  "coordinates": {
+    "lat": 39.768725,
+    "lon": -121.827091,
+    "place_name": "2833 Eaton Road, Chico, California 95973, United States",
+    "geocoded_at": "2025-10-26T16:01:43.741Z"
+  }
+}

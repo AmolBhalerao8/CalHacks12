@@ -1,0 +1,21 @@
+{
+  "apartment_id": "apt_21eac76f6bca",
+  "address": "1019-1021 W 5th Street, Chico, CA 95928, USA",
+  "price": "$1765/month",
+  "listing_url": "https://www.rentcollegepads.com/city/chico-ca/listings/1019-1021-w-5th-street-49199",
+  "scraped_at": "2025-10-26T15:38:21.852Z",
+  "html_file": "apt_21eac76f6bca.html",
+  "html_size_bytes": 223073,
+  "details": {},
+  "amenities": [],
+  "utilities": {},
+  "contact": {},
+  "pet_policy": null,
+  "parking": null,
+  "coordinates": {
+    "lat": 39.723111,
+    "lon": -121.845683,
+    "place_name": "West 5th Street, Chico, California 95928, United States",
+    "geocoded_at": "2025-10-26T16:02:07.769Z"
+  }
+}

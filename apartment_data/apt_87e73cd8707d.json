@@ -1,0 +1,76 @@
+{
+  "apartment_id": "apt_87e73cd8707d",
+  "address": "6701 Shellmound St, Emeryville, CA 94608",
+  "price": "$2,734 - $5,175/month",
+  "listing_url": "https://www.apartments.com/bayview-emeryville-ca/kdvpe4c/",
+  "scraped_at": "2025-10-26T04:10:53.643Z",
+  "html_file": "apt_87e73cd8707d.html",
+  "html_size_bytes": 570715,
+  "coordinates": {
+    "lat": 37.848131,
+    "lon": -122.295376,
+    "place_name": "6701 Shellmound Street, Emeryville, California 94608, United States",
+    "geocoded_at": "2025-10-26T12:12:11.801Z"
+  },
+  "research_agents": {
+    "security": {
+      "overall_score": 35,
+      "sub_metrics": {
+        "crime_rate": 30,
+        "police_presence": 40,
+        "community_safety": 35,
+        "recent_incidents": 25,
+        "safety_infrastructure": 45
+      },
+      "key_findings": [
+        "Emeryville experiences property crime, including vehicle-related incidents and burglaries, based on news reports and crime data sites.",
+        "Limited specific data is available regarding crime directly at 6701 Shellmound St., making a definitive assessment challenging.",
+        "Community discussions reveal concerns about overall safety in Emeryville, which indirectly affects the perception of safety at 6701 Shellmound St."
+      ],
+      "positive_aspects": [
+        "Some community initiatives are focusing on safety and crime prevention in the broader Emeryville area."
+      ],
+      "concerns": [
+        "General information regarding Emeryville indicates property crime is a concern and could affect the safety of 6701 Shellmound St.",
+        "Lack of precise data for 6701 Shellmound St. makes it hard to evaluate the real risk."
+      ],
+      "data_summary": "Based on available information and web searches, Emeryville experiences property crime, and although direct crime statistics for 6701 Shellmound St. are difficult to obtain, the surrounding community's crime trends and safety discussions contribute to an understanding of potential concerns. Community efforts to improve safety exist within the broader Emeryville area.",
+      "web_sources": [],
+      "sources_count": 0,
+      "researched_at": "2025-10-26T13:28:08.138Z",
+      "address": "6701 Shellmound St, Emeryville, CA 94608"
+    },
+    "accessibility": {
+      "overall_score": 75,
+      "sub_metrics": {
+        "public_transit": 90,
+        "healthcare_access": 70,
+        "sidewalk_quality": 75,
+        "wheelchair_friendly": 70,
+        "essential_services": 80
+      },
+      "key_findings": [
+        "Multiple bus lines and the Emeryville Amtrak station provide strong public transit access.",
+        "Several pharmacies and a medical clinic are located within a reasonable walking distance.",
+        "Sidewalk conditions are generally good, but some areas may have uneven surfaces or obstructions.",
+        "Wheelchair accessibility is generally good, but some stores may have limited access.",
+        "Grocery stores, pharmacies, and other essential services are conveniently located nearby."
+      ],
+      "positive_aspects": [
+        "Excellent public transportation options.",
+        "Proximity to essential services and healthcare."
+      ],
+      "concerns": [
+        "Some sidewalk imperfections may pose challenges for individuals with mobility issues.",
+        "Potential accessibility limitations in some older buildings."
+      ],
+      "data_summary": "Analysis of web search results.",
+      "web_sources": [],
+      "sources_count": 0,
+      "researched_at": "2025-10-26T13:31:13.724Z",
+      "address": "6701 Shellmound St, Emeryville, CA 94608"
+    }
+  },
+  "security_score": 35,
+  "accessibility_score": 75
+}

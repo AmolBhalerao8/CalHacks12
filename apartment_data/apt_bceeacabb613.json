@@ -1,0 +1,15 @@
+{
+  "apartment_id": "apt_bceeacabb613",
+  "address": "2072 Addison St, Berkeley, CA 94704",
+  "price": "$4,295 - $6,000/month",
+  "listing_url": "https://www.apartments.com/the-artisan-berkeley-ca/p5v76lv/",
+  "scraped_at": "2025-10-26T04:21:57.887Z",
+  "html_file": "apt_bceeacabb613.html",
+  "html_size_bytes": 298177,
+  "coordinates": {
+    "lat": 37.870883,
+    "lon": -122.268878,
+    "place_name": "2072 Addison Street, Berkeley, California 94704, United States",
+    "geocoded_at": "2025-10-26T12:12:15.334Z"
+  }
+}

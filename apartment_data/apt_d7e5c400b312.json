@@ -1,0 +1,48 @@
+{
+  "apartment_id": "apt_d7e5c400b312",
+  "address": "2160 Humboldt Rd, Chico, CA 95928",
+  "price": "$1,780/month",
+  "listing_url": "https://www.apartments.com/2160-humboldt-rd-chico-ca-unit-215-315/ed8h9gn/",
+  "scraped_at": "2025-10-26T16:00:21.507Z",
+  "html_file": "apt_d7e5c400b312.html",
+  "html_size_bytes": 180874,
+  "details": {
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "square_feet": "1,151 sq ft",
+    "deposit": "$1,780",
+    "lease_length": null,
+    "available_date": "2025-10-21"
+  },
+  "amenities": [
+    "Washer/Dryer",
+    "Cable Ready",
+    "Security System",
+    "Dishwasher",
+    "Disposal",
+    "Microwave",
+    "Oven",
+    "Refrigerator",
+    "Vinyl Flooring",
+    "Fenced Lot"
+  ],
+  "utilities": {
+    "water": null,
+    "electricity": null,
+    "internet": null,
+    "gas": null
+  },
+  "contact": {
+    "phone": "(530) 324-5418",
+    "email": null,
+    "office_hours": null
+  },
+  "pet_policy": "Pets allowed",
+  "parking": null,
+  "coordinates": {
+    "lat": 39.739603,
+    "lon": -121.802173,
+    "place_name": "2160 Humboldt Road, Chico, California 95928, United States",
+    "geocoded_at": "2025-10-26T16:02:15.200Z"
+  }
+}

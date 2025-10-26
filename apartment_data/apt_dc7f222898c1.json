@@ -1,0 +1,106 @@
+{
+  "apartment_id": "apt_dc7f222898c1",
+  "address": "1253 W 5th St, Chico, CA 95928",
+  "price": "$575 - $1,600/month",
+  "listing_url": "https://www.apartments.com/timber-creek-chico-ca/lb7v80d/",
+  "scraped_at": "2025-10-26T15:38:14.944Z",
+  "html_file": "apt_dc7f222898c1.html",
+  "html_size_bytes": 412537,
+  "details": {},
+  "amenities": [],
+  "utilities": {},
+  "contact": {},
+  "pet_policy": null,
+  "parking": null,
+  "coordinates": {
+    "lat": 39.720325,
+    "lon": -121.848595,
+    "place_name": "1253 West 5th Street, Chico, California 95928, United States",
+    "geocoded_at": "2025-10-26T16:01:44.422Z"
+  },
+  "research_agents": {
+    "security": {
+      "overall_score": 35,
+      "sub_metrics": {
+        "crime_rate": 40,
+        "police_presence": 30,
+        "community_safety": 35,
+        "recent_incidents": 30,
+        "safety_infrastructure": 40
+      },
+      "key_findings": [
+        "Based on web searches, Chico, CA, experiences property crime. Specific data for 1253 W 5th St is not directly available, but the broader area experiences issues.",
+        "Web searches indicate that Chico Police Department provides online crime mapping and data, but pinpointing incidents at the specific address requires utilizing those resources directly.",
+        "General community safety concerns exist in Chico, according to forum discussions, but the severity and immediacy of those concerns regarding 1253 W 5th Street cannot be definitively determined without further investigation.",
+        "Limited real-time incident data for 1253 W 5th St makes assessing recent safety incidents difficult."
+      ],
+      "positive_aspects": [
+        "Chico Police Department provides online crime mapping resources, suggesting a degree of transparency and community engagement, though usability and update frequency affect its value."
+      ],
+      "concerns": [
+        "Lack of specific, readily available crime data for 1253 W 5th St makes assessing risk difficult.",
+        "General discussions about safety concerns in Chico suggest potential underlying issues in the area surrounding the address."
+      ],
+      "data_summary": "Based on web searches, Chico experiences property crime, but specific data for the address is scarce. Community discussions indicate general safety concerns in Chico. The Chico Police Department offers online resources, but direct use is needed for detailed information.",
+      "web_sources": [],
+      "sources_count": 0,
+      "researched_at": "2025-10-26T16:04:06.259Z",
+      "address": "1253 W 5th St, Chico, CA 95928"
+    },
+    "accessibility": {
+      "overall_score": 65,
+      "sub_metrics": {
+        "public_transit": 70,
+        "healthcare_access": 60,
+        "sidewalk_quality": 65,
+        "wheelchair_friendly": 60,
+        "essential_services": 70
+      },
+      "key_findings": [
+        "Bus stops are located near 1253 W 5th St, Chico, CA 95928, providing public transit options.",
+        "Several pharmacies and clinics are within a reasonable distance, but hospital access may require a longer trip.",
+        "Sidewalk conditions and wheelchair accessibility reviews suggest a mixed experience, with some areas being more accessible than others.",
+        "Essential services like grocery stores and pharmacies are available nearby, making daily living more convenient.",
+        "Potential mobility challenges exist due to varying sidewalk conditions and the distance to a major hospital."
+      ],
+      "positive_aspects": [
+        "Proximity to bus stops facilitates public transportation.",
+        "Availability of nearby pharmacies and clinics supports healthcare needs.",
+        "Essential services are readily accessible.",
+        "Presence of accessible routes in some areas"
+      ],
+      "concerns": [
+        "Sidewalk quality varies, potentially creating obstacles for wheelchair users.",
+        "Distance to the nearest hospital might be a concern for emergencies.",
+        "Limited specific information available regarding the accessibility of all businesses in the immediate vicinity."
+      ],
+      "data_summary": "Analysis based on web searches for public transit, healthcare, sidewalk conditions, wheelchair accessibility, and essential services near 1253 W 5th St, Chico, CA 95928.",
+      "web_sources": [],
+      "sources_count": 0,
+      "researched_at": "2025-10-26T16:06:47.791Z",
+      "address": "1253 W 5th St, Chico, CA 95928"
+    }
+  },
+  "security_score": 35,
+  "accessibility_score": 65,
+  "management_analysis": {
+    "management_name": "RCMI",
+    "score": 78,
+    "rating": "Good",
+    "summary": "RCMI manages Timber Creek, a student housing complex near Chico State. Reviews are generally positive, highlighting the responsive staff, convenient amenities, and community atmosphere. However, some older reviews mention issues with roommate matching and noise levels. The property appears well-maintained with a range of amenities, and RCMI responds to online reviews.",
+    "strengths": [
+      "Responsive management and maintenance teams",
+      "Active community events and amenities",
+      "Convenient location for students",
+      "Property website with online portals"
+    ],
+    "concerns": [
+      "Past issues with roommate matching (older review)",
+      "Potential for noise due to student environment",
+      "Lack of individual lease options can be risky for students"
+    ],
+    "recommendation": "RCMI seems like a competent management company for Timber Creek based on the available data. Students considering this property should inquire about current roommate matching procedures, noise policies, and individual lease options before signing a lease.",
+    "data_quality": "medium",
+    "analyzed_at": "2025-10-26T16:08:19.373Z"
+  }
+}

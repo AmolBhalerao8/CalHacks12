@@ -1,0 +1,15 @@
+{
+  "apartment_id": "apt_7fa6cf02ae27",
+  "address": "2010 5th St, Berkeley, CA 94710",
+  "price": "$2,828 - $4,172/month",
+  "listing_url": "https://www.apartments.com/aquatic-fourth-street-berkeley-ca/rcwnvz2/",
+  "scraped_at": "2025-10-26T04:21:57.875Z",
+  "html_file": "apt_7fa6cf02ae27.html",
+  "html_size_bytes": 957778,
+  "coordinates": {
+    "lat": 37.867017,
+    "lon": -122.298942,
+    "place_name": "2010 Fifth Street, Berkeley, California 94710, United States",
+    "geocoded_at": "2025-10-26T12:12:19.500Z"
+  }
+}

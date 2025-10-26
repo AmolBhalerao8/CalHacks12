@@ -1,0 +1,21 @@
+{
+  "apartment_id": "apt_b7a76597ff94",
+  "address": "259 Rio Lindo Ave, Chico, CA 95926",
+  "price": "$840 - $1,600/month",
+  "listing_url": "https://www.apartments.com/phoenix-apartments-chico-ca/dqh3yeh/",
+  "scraped_at": "2025-10-26T15:38:16.419Z",
+  "html_file": "apt_b7a76597ff94.html",
+  "html_size_bytes": 252320,
+  "details": {},
+  "amenities": [],
+  "utilities": {},
+  "contact": {},
+  "pet_policy": null,
+  "parking": null,
+  "coordinates": {
+    "lat": 39.75295,
+    "lon": -121.853995,
+    "place_name": "259 Rio Lindo Avenue, Chico, California 95926, United States",
+    "geocoded_at": "2025-10-26T16:01:49.196Z"
+  }
+}

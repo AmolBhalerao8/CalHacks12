@@ -1,0 +1,173 @@
+{
+  "apartment_id": "apt_0d4455901df4",
+  "address": "2024 Durant Ave, Berkeley, CA 94704",
+  "price": "$1,050 - $2,950/month",
+  "listing_url": "https://www.apartments.com/found-study-downtown-berkeley-berkeley-ca/nhlhx2p/",
+  "scraped_at": "2025-10-26T04:10:30.002Z",
+  "html_file": "apt_0d4455901df4.html",
+  "html_size_bytes": 484070,
+  "details": {
+    "bedrooms": null,
+    "bathrooms": null,
+    "square_feet": null,
+    "deposit": "$1,000",
+    "lease_length": "12 months",
+    "available_date": "2026-08-15"
+  },
+  "amenities": [
+    "Furnished Units Available",
+    "Elevator",
+    "Clubhouse",
+    "Roof Terrace",
+    "Controlled Access",
+    "Recycling",
+    "Business Center",
+    "Grill",
+    "Community-Wide WiFi",
+    "Maintenance on site",
+    "Property Manager on Site",
+    "Video Patrol",
+    "Trash Pickup - Door to Door",
+    "Planned Social Activities",
+    "EV Charging",
+    "Public Transportation",
+    "Key Fob Entry",
+    "Lounge",
+    "Breakfast/Coffee Concierge",
+    "Sundeck",
+    "Courtyard",
+    "Picnic Area",
+    "Individual Locking Bedrooms",
+    "Private Bathroom",
+    "Roommate Matching",
+    "Shuttle To Campus",
+    "Study Lounge",
+    "Walk To Campus",
+    "Individual Leases Available",
+    "Private Ensuite Bathroom",
+    "Bay Area / San Francisco Views",
+    "Roommate Matching Services",
+    "Courtyard with Fireplace",
+    "Balconies in Select Homes",
+    "Valet Trash Services",
+    "24hr Study Lounge",
+    "Ceiling Fan",
+    "Coffee Machine",
+    "Rooftop",
+    "Vending Machines",
+    "Ensuite Balcony",
+    "Wi-Fi",
+    "Washer/Dryer",
+    "Air Conditioning",
+    "Heating",
+    "Smoke Free",
+    "Double Vanities",
+    "Tub/Shower",
+    "Fireplace",
+    "Framed Mirrors",
+    "Dishwasher",
+    "Disposal",
+    "Ice Maker",
+    "Stainless Steel Appliances",
+    "Pantry",
+    "Island Kitchen",
+    "Eat-in Kitchen",
+    "Kitchen",
+    "Microwave",
+    "Oven",
+    "Range",
+    "Refrigerator",
+    "Freezer",
+    "Breakfast Nook",
+    "Quartz Countertops",
+    "Gas Range",
+    "Hardwood Floors",
+    "Dining Room",
+    "Loft Layout",
+    "Double Pane Windows",
+    "Large Bedrooms",
+    "Floor to Ceiling Windows",
+    "Balcony"
+  ],
+  "utilities": {
+    "water": "tenant pays",
+    "electricity": null,
+    "internet": null,
+    "gas": null
+  },
+  "contact": {
+    "phone": "(510) 721-2335",
+    "email": null,
+    "office_hours": "Mon-Fri 10am - 5pm"
+  },
+  "pet_policy": "No pets",
+  "parking": "Garage Lot",
+  "coordinates": {
+    "lat": 37.8662,
+    "lon": -122.268947,
+    "place_name": "2024 Durant Avenue, Berkeley, California 94704, United States",
+    "geocoded_at": "2025-10-26T12:12:10.618Z"
+  },
+  "research_agents": {
+    "security": {
+      "overall_score": 45,
+      "sub_metrics": {
+        "crime_rate": 50,
+        "police_presence": 40,
+        "community_safety": 40,
+        "recent_incidents": 40,
+        "safety_infrastructure": 55
+      },
+      "key_findings": [
+        "Limited information available for the specific address, making definitive conclusions challenging.",
+        "General crime statistics for Berkeley indicate property crime is a concern.",
+        "Community perception of safety near UC Berkeley varies, with some concerns about nighttime safety."
+      ],
+      "positive_aspects": [
+        "Proximity to UC Berkeley suggests potential for security resources and patrols, though the extent of their reach to 2024 Durant Ave is unclear."
+      ],
+      "concerns": [
+        "Lack of detailed, address-specific crime data makes it difficult to accurately assess the risk at 2024 Durant Ave.",
+        "General reports of property crime in Berkeley raise concerns about potential incidents near the address."
+      ],
+      "data_summary": "Due to the absence of pre-scraped data and limitations in specific information from web searches regarding 2024 Durant Ave, Berkeley, the analysis relies on broader crime trends and general safety perceptions in the area. More precise data is needed for a comprehensive security assessment.",
+      "web_sources": [],
+      "sources_count": 0,
+      "researched_at": "2025-10-26T13:27:34.403Z",
+      "address": "2024 Durant Ave, Berkeley, CA 94704"
+    },
+    "accessibility": {
+      "overall_score": 75,
+      "sub_metrics": {
+        "public_transit": 90,
+        "healthcare_access": 80,
+        "sidewalk_quality": 70,
+        "wheelchair_friendly": 70,
+        "essential_services": 85
+      },
+      "key_findings": [
+        "Multiple bus stops are located within a short walking distance of 2024 Durant Ave, providing good public transportation access.",
+        "Several clinics and pharmacies are readily accessible within walking distance, ensuring convenient healthcare access.",
+        "Sidewalk quality is generally good but may have some uneven surfaces or cracks that could pose challenges for wheelchair users.",
+        "Wheelchair accessibility is mixed, with some businesses and establishments offering accessible entrances and facilities, while others may have limitations.",
+        "Essential services like grocery stores and pharmacies are nearby, catering to daily needs."
+      ],
+      "positive_aspects": [
+        "Excellent public transit options available.",
+        "Good access to healthcare facilities and pharmacies.",
+        "Close proximity to essential services."
+      ],
+      "concerns": [
+        "Sidewalk quality may be inconsistent in certain areas, potentially affecting wheelchair users and individuals with mobility impairments.",
+        "Wheelchair accessibility may not be universally available across all businesses and establishments."
+      ],
+      "data_summary": "No pre-scraped data available. Analysis based on live web search for public transit, healthcare, accessibility information, and sidewalk conditions near 2024 Durant Ave, Berkeley, CA 94704.",
+      "web_sources": [],
+      "sources_count": 0,
+      "researched_at": "2025-10-26T13:30:42.663Z",
+      "address": "2024 Durant Ave, Berkeley, CA 94704"
+    }
+  },
+  "security_score": 45,
+  "accessibility_score": 75
+}

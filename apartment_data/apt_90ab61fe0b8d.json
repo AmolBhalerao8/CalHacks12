@@ -1,0 +1,15 @@
+{
+  "apartment_id": "apt_90ab61fe0b8d",
+  "address": "2609 Ellsworth Street #105, Berkeley, CA",
+  "price": "$3,000",
+  "listing_url": "https://www.northberkeleyproperties.com/nbp-2609-ellsworth-street-105/",
+  "scraped_at": "2025-10-26T04:21:57.968Z",
+  "html_file": "apt_90ab61fe0b8d.html",
+  "html_size_bytes": 152673,
+  "coordinates": {
+    "lat": 37.86223,
+    "lon": -122.262198,
+    "place_name": "2609 Ellsworth Street, Berkeley, California 94704, United States",
+    "geocoded_at": "2025-10-26T12:12:32.571Z"
+  }
+}

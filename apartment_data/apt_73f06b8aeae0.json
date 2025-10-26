@@ -1,0 +1,147 @@
+{
+  "apartment_id": "apt_73f06b8aeae0",
+  "address": "2310 Fulton St, Berkeley, CA 94704",
+  "price": "$2,495 - $2,995/month",
+  "listing_url": "https://www.apartments.com/stadium-place-apartments-berkeley-ca/br9bmwb/",
+  "scraped_at": "2025-10-26T04:21:57.911Z",
+  "html_file": "apt_73f06b8aeae0.html",
+  "html_size_bytes": 303124,
+  "details": {
+    "bedrooms": null,
+    "bathrooms": null,
+    "square_feet": null,
+    "deposit": null,
+    "lease_length": "12 months",
+    "available_date": null
+  },
+  "amenities": [
+    "Fitness Center",
+    "Laundry Facilities",
+    "Elevator",
+    "Clubhouse",
+    "Roof Terrace",
+    "Controlled Access",
+    "Business Center",
+    "Community-Wide WiFi",
+    "Package Service",
+    "Wi-Fi",
+    "Online Services",
+    "Key Fob Entry",
+    "Lounge",
+    "Bicycle Storage",
+    "Individual Locking Bedrooms",
+    "Private Bathroom",
+    "Roommate Matching",
+    "Study Lounge",
+    "Walk To Campus",
+    "Near Shopping",
+    ".2 Miles From Downtown Berkeley",
+    ".8 Miles From Bart",
+    "Accepts Section 8",
+    "Valet Trash Service",
+    "0.4 Miles From U C Berkeley",
+    "Near Restaurants",
+    "High Speed Internet Access",
+    "Heating",
+    "Smoke Free",
+    "Tub/Shower",
+    "Sprinkler System",
+    "Dishwasher",
+    "Disposal",
+    "Granite Countertops",
+    "Stainless Steel Appliances",
+    "Kitchen",
+    "Microwave",
+    "Oven",
+    "Range",
+    "Refrigerator",
+    "Hardwood Floors",
+    "Carpet",
+    "Den",
+    "Window Coverings",
+    "Patio",
+    "Porch"
+  ],
+  "utilities": {
+    "water": null,
+    "electricity": null,
+    "internet": null,
+    "gas": null
+  },
+  "contact": {
+    "phone": "(510) 878-6456",
+    "email": null,
+    "office_hours": "By Appointment"
+  },
+  "pet_policy": "Pets allowed",
+  "parking": "$250 / mo",
+  "coordinates": {
+    "lat": 37.867271,
+    "lon": -122.26619,
+    "place_name": "2310 Fulton Street, Berkeley, California 94704, United States",
+    "geocoded_at": "2025-10-26T12:12:14.161Z"
+  },
+  "research_agents": {
+    "security": {
+      "overall_score": 55,
+      "sub_metrics": {
+        "crime_rate": 60,
+        "police_presence": 50,
+        "community_safety": 65,
+        "recent_incidents": 40,
+        "safety_infrastructure": 60
+      },
+      "key_findings": [
+        "Limited direct crime data available for 2310 Fulton St specifically. Web searches indicate general crime trends and incidents in Berkeley.",
+        "Community forums suggest concerns about property crime and public safety around the UC Berkeley campus, which includes Fulton Street.",
+        "Police presence appears focused on the broader UC Berkeley campus area based on incident reports and online discussions."
+      ],
+      "positive_aspects": [
+        "The presence of UC Berkeley may contribute to a degree of community watchfulness and reporting.",
+        "Availability of resources like community safety alerts from UC Berkeley."
+      ],
+      "concerns": [
+        "Proximity to a major university campus can lead to increased petty crime and public safety issues.",
+        "Limited dedicated security infrastructure information available for 2310 Fulton St.",
+        "Vagueness of police statistics makes it difficult to determine actual risk."
+      ],
+      "data_summary": "Analysis is based on general crime trends and incidents around UC Berkeley, community discussions, and police resource information related to the general area near 2310 Fulton St. Specific data for the target address is scarce, requiring the analysis to rely on extrapolation from broader regional trends.",
+      "web_sources": [],
+      "sources_count": 0,
+      "researched_at": "2025-10-26T13:29:08.496Z",
+      "address": "2310 Fulton St, Berkeley, CA 94704"
+    },
+    "accessibility": {
+      "overall_score": 75,
+      "sub_metrics": {
+        "public_transit": 85,
+        "healthcare_access": 70,
+        "sidewalk_quality": 70,
+        "wheelchair_friendly": 75,
+        "essential_services": 80
+      },
+      "key_findings": [
+        "Multiple bus stops are located within a short walking distance of 2310 Fulton St, Berkeley, CA 94704.",
+        "Alta Bates Summit Medical Center - Herrick Campus is located approximately 1.4 miles away, accessible by public transit or car. Several smaller clinics and pharmacies are closer.",
+        "Sidewalk quality appears to be generally good in the area, but potential issues like cracks and uneven surfaces might exist in some locations.",
+        "The area around 2310 Fulton St offers a variety of essential services, including grocery stores and pharmacies, within a reasonable distance.",
+        "Wheelchair accessibility information specific to 2310 Fulton St is limited; contacting the building directly is recommended."
+      ],
+      "positive_aspects": [
+        "Excellent public transit options provide easy access to surrounding areas.",
+        "Close proximity to essential services makes daily errands convenient."
+      ],
+      "concerns": [
+        "While general accessibility is likely adequate, confirm specific wheelchair accessibility features at 2310 Fulton St.",
+        "Sidewalk quality is generally good but may present challenges in isolated spots."
+      ],
+      "data_summary": "Analysis based on web search results for the area surrounding 2310 Fulton St, Berkeley, CA 94704. Public transit options are readily available. Several healthcare facilities are within a reasonable distance. Sidewalks appear to be generally well-maintained, though minor issues might exist. Essential services such as grocery stores and pharmacies are also conveniently located nearby.",
+      "web_sources": [],
+      "sources_count": 0,
+      "researched_at": "2025-10-26T13:32:15.396Z",
+      "address": "2310 Fulton St, Berkeley, CA 94704"
+    }
+  },
+  "security_score": 55,
+  "accessibility_score": 75
+}

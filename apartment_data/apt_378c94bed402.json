@@ -1,0 +1,15 @@
+{
+  "apartment_id": "apt_378c94bed402",
+  "address": "1122 University Ave, Berkeley, CA 94702",
+  "price": "$2,782 - $3,950/month",
+  "listing_url": "https://www.apartments.com/1122u-berkeley-ca/x5ewq2m/",
+  "scraped_at": "2025-10-26T04:21:57.917Z",
+  "html_file": "apt_378c94bed402.html",
+  "html_size_bytes": 415463,
+  "coordinates": {
+    "lat": 37.868974,
+    "lon": -122.290896,
+    "place_name": "1122 University Avenue, Berkeley, California 94702, United States",
+    "geocoded_at": "2025-10-26T12:12:18.295Z"
+  }
+}

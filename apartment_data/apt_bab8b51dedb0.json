@@ -1,0 +1,63 @@
+{
+  "apartment_id": "apt_bab8b51dedb0",
+  "address": "1521 Nord Ave, Chico, CA 95926",
+  "price": "$1,800 - $2,125/month",
+  "listing_url": "https://www.apartments.com/nord-gardens-chico-ca/t5htcg8/",
+  "scraped_at": "2025-10-26T16:00:03.793Z",
+  "html_file": "apt_bab8b51dedb0.html",
+  "html_size_bytes": 249581,
+  "details": {
+    "bedrooms": null,
+    "bathrooms": null,
+    "square_feet": null,
+    "deposit": "$2,000",
+    "lease_length": null,
+    "available_date": null
+  },
+  "amenities": [
+    "Pool",
+    "Fitness Center",
+    "Grill",
+    "Basketball Court",
+    "Washer/Dryer",
+    "Air Conditioning",
+    "Dishwasher",
+    "Microwave",
+    "Property Manager on Site",
+    "Public Transportation",
+    "Walk-Up",
+    "Picnic Area",
+    "Walk To Campus",
+    "Heating",
+    "Smoke Free",
+    "Double Vanities",
+    "Tub/Shower",
+    "Disposal",
+    "Range",
+    "Refrigerator",
+    "Carpet",
+    "Tile Floors",
+    "Vinyl Flooring",
+    "Office",
+    "Large Bedrooms"
+  ],
+  "utilities": {
+    "water": null,
+    "electricity": null,
+    "internet": null,
+    "gas": null
+  },
+  "contact": {
+    "phone": "(888) 301-8102",
+    "email": null,
+    "office_hours": "Mon-Fri 1pm - 5pm"
+  },
+  "pet_policy": null,
+  "parking": "Surface Lot",
+  "coordinates": {
+    "lat": 39.734365,
+    "lon": -121.866547,
+    "place_name": "1521 Nord Avenue, Chico, California 95926, United States",
+    "geocoded_at": "2025-10-26T16:02:09.770Z"
+  }
+}

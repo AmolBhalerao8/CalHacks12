@@ -1,0 +1,43 @@
+{
+  "apartment_id": "apt_d9c113a13a36",
+  "address": "2124 Bancroft Way #4869022, Berkeley, CA 94704",
+  "price": "$2,695/mo",
+  "listing_url": "https://www.trulia.com/building/ursa-berkeley-2124-bancroft-way-berkeley-ca-94704-2749394019",
+  "scraped_at": "2025-10-26T04:30:28.663Z",
+  "html_file": "apt_d9c113a13a36.html",
+  "html_size_bytes": 469192,
+  "details": {
+    "bedrooms": null,
+    "bathrooms": 1,
+    "square_feet": 390,
+    "deposit": "$2,695",
+    "lease_length": null,
+    "available_date": null
+  },
+  "amenities": [
+    "Patio",
+    "Laundry Facilities",
+    "Bicycle Storage",
+    "Garden",
+    "Elevators"
+  ],
+  "utilities": {
+    "water": null,
+    "electricity": null,
+    "internet": null,
+    "gas": null
+  },
+  "contact": {
+    "phone": "(510) 800-6706",
+    "email": null,
+    "office_hours": "Mon - Fri 9:00am to 5:00pm"
+  },
+  "pet_policy": "Pets allowed",
+  "parking": "Parking Lot",
+  "coordinates": {
+    "lat": 37.86738,
+    "lon": -122.266543,
+    "place_name": "2124 Bancroft Way, Berkeley, California 94704, United States",
+    "geocoded_at": "2025-10-26T12:12:27.685Z"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "apartment_id": "apt_098bba247878",
+  "address": "719 Chestnut St, Chico, CA 95928",
+  "price": "$2,500 - $2,750/month",
+  "listing_url": "https://www.apartments.com/719-chestnut-st-chico-ca/tvwkyyc/",
+  "scraped_at": "2025-10-26T15:38:18.652Z",
+  "html_file": "apt_098bba247878.html",
+  "html_size_bytes": 295285,
+  "details": {},
+  "amenities": [],
+  "utilities": {},
+  "contact": {},
+  "pet_policy": null,
+  "parking": null,
+  "coordinates": {
+    "lat": 39.72436,
+    "lon": -121.839583,
+    "place_name": "719 Chestnut Street, Chico, California 95928, United States",
+    "geocoded_at": "2025-10-26T16:01:56.750Z"
+  }
+}

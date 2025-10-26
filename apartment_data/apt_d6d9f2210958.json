@@ -1,0 +1,21 @@
+{
+  "apartment_id": "apt_d6d9f2210958",
+  "address": "1991 Humboldt Rd, Chico, CA 95928",
+  "price": "$1,500 - $2,300/month",
+  "listing_url": "https://www.apartments.com/avery-oaks-apartments-chico-ca/dp958rl/",
+  "scraped_at": "2025-10-26T15:38:19.442Z",
+  "html_file": "apt_d6d9f2210958.html",
+  "html_size_bytes": 385013,
+  "details": {},
+  "amenities": [],
+  "utilities": {},
+  "contact": {},
+  "pet_policy": null,
+  "parking": null,
+  "coordinates": {
+    "lat": 39.737318,
+    "lon": -121.805228,
+    "place_name": "1991 Humboldt Road, Chico, California 95928, United States",
+    "geocoded_at": "2025-10-26T16:01:59.455Z"
+  }
+}

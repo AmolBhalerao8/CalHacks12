@@ -1,0 +1,15 @@
+{
+  "apartment_id": "apt_41653e8497cb",
+  "address": "3015 San Pablo Ave, Berkeley, CA 94702",
+  "price": "$2,325 - $3,876/month",
+  "listing_url": "https://www.apartments.com/aquatic-higby-berkeley-ca/xvnbl4n/",
+  "scraped_at": "2025-10-26T04:21:57.906Z",
+  "html_file": "apt_41653e8497cb.html",
+  "html_size_bytes": 668690,
+  "coordinates": {
+    "lat": 37.851821,
+    "lon": -122.286126,
+    "place_name": "3015 San Pablo Avenue, Berkeley, California 94702, United States",
+    "geocoded_at": "2025-10-26T12:12:18.882Z"
+  }
+}

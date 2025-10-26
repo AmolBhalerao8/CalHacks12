@@ -1,0 +1,21 @@
+{
+  "apartment_id": "apt_c3d48882d665",
+  "address": "1051 E Lassen Ave, Chico, CA 95973",
+  "price": "$1,195/month",
+  "listing_url": "https://www.apartments.com/burnap-gardens-apartments-chico-ca/9zqp664/",
+  "scraped_at": "2025-10-26T15:38:19.882Z",
+  "html_file": "apt_c3d48882d665.html",
+  "html_size_bytes": 250260,
+  "details": {},
+  "amenities": [],
+  "utilities": {},
+  "contact": {},
+  "pet_policy": null,
+  "parking": null,
+  "coordinates": {
+    "lat": 39.770555,
+    "lon": -121.84748,
+    "place_name": "1051 East Lassen Avenue, Chico, California 95973, United States",
+    "geocoded_at": "2025-10-26T16:02:00.829Z"
+  }
+}

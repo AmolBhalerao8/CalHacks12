@@ -1,0 +1,15 @@
+{
+  "apartment_id": "apt_bfc2945a1d3e",
+  "address": "4421 Gilbert St, Oakland, CA 94611",
+  "price": "$1,800 - $2,700/month",
+  "listing_url": "https://www.apartments.com/quarryridge-apartments-oakland-ca/bys0tmb/",
+  "scraped_at": "2025-10-26T04:21:57.830Z",
+  "html_file": "apt_bfc2945a1d3e.html",
+  "html_size_bytes": 352744,
+  "coordinates": {
+    "lat": 37.832916,
+    "lon": -122.251444,
+    "place_name": "4421 Gilbert Street, Oakland, California 94611, United States",
+    "geocoded_at": "2025-10-26T12:12:21.251Z"
+  }
+}

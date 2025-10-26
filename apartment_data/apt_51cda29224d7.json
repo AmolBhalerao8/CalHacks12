@@ -1,0 +1,21 @@
+{
+  "apartment_id": "apt_51cda29224d7",
+  "address": "1143 N Cedar St Chico, CA 95926",
+  "price": "$1530 - $1875/month",
+  "listing_url": "https://www.rentcollegepads.com/city/chico-ca/listings/cedar-park-48019",
+  "scraped_at": "2025-10-26T15:38:21.284Z",
+  "html_file": "apt_51cda29224d7.html",
+  "html_size_bytes": 256383,
+  "details": {},
+  "amenities": [],
+  "utilities": {},
+  "contact": {},
+  "pet_policy": null,
+  "parking": null,
+  "coordinates": {
+    "lat": 39.733825,
+    "lon": -121.85887,
+    "place_name": "1143 North Cedar Street, Chico, California 95926, United States",
+    "geocoded_at": "2025-10-26T16:02:05.872Z"
+  }
+}

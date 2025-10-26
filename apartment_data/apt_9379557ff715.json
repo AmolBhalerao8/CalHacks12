@@ -1,0 +1,45 @@
+{
+  "apartment_id": "apt_9379557ff715",
+  "address": "629 W 2nd Ave, Chico, CA 95926",
+  "price": "N/A",
+  "listing_url": "https://www.apartments.com/madison-townhomes-chico-ca/zjpbzny/",
+  "scraped_at": "2025-10-26T16:00:10.434Z",
+  "html_file": "apt_9379557ff715.html",
+  "html_size_bytes": 226077,
+  "details": {
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "square_feet": 1185,
+    "deposit": null,
+    "lease_length": null,
+    "available_date": null
+  },
+  "amenities": [
+    "Laundry Facilities",
+    "Dishwasher",
+    "Range",
+    "Refrigerator",
+    "Assigned Parking",
+    "Landscaping Service",
+    "Trash Service"
+  ],
+  "utilities": {
+    "water": null,
+    "electricity": null,
+    "internet": null,
+    "gas": null
+  },
+  "contact": {
+    "phone": "(530) 767-3989",
+    "email": null,
+    "office_hours": null
+  },
+  "pet_policy": null,
+  "parking": "Surface Lot",
+  "coordinates": {
+    "lat": 39.735305,
+    "lon": -121.855119,
+    "place_name": "629 West 2nd Avenue, Chico, California 95926, United States",
+    "geocoded_at": "2025-10-26T16:02:11.131Z"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "apartment_id": "apt_a195190327a7",
+  "address": "1850 Humboldt Rd, Chico, CA 95928",
+  "price": "$1,150 - $1,375/month",
+  "listing_url": "https://www.apartments.com/humboldt-park-chico-ca/klrm62b/",
+  "scraped_at": "2025-10-26T15:38:19.241Z",
+  "html_file": "apt_a195190327a7.html",
+  "html_size_bytes": 239100,
+  "details": {},
+  "amenities": [],
+  "utilities": {},
+  "contact": {},
+  "pet_policy": null,
+  "parking": null,
+  "coordinates": {
+    "lat": 39.737581,
+    "lon": -121.809292,
+    "place_name": "1850 Humboldt Road, Chico, California 95928, United States",
+    "geocoded_at": "2025-10-26T16:01:58.784Z"
+  }
+}

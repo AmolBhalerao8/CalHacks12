@@ -1,0 +1,21 @@
+{
+  "apartment_id": "apt_3de404090d30",
+  "address": "581 Pomona Ave, Chico, CA 95928",
+  "price": "N/A",
+  "listing_url": "https://www.apartments.com/pomona-townhomes-chico-ca/wp7v83j/",
+  "scraped_at": "2025-10-26T15:38:14.516Z",
+  "html_file": "apt_3de404090d30.html",
+  "html_size_bytes": 283685,
+  "details": {},
+  "amenities": [],
+  "utilities": {},
+  "contact": {},
+  "pet_policy": null,
+  "parking": null,
+  "coordinates": {
+    "lat": 39.71823,
+    "lon": -121.850872,
+    "place_name": "581 Pomona Avenue, Chico, California 95928, United States",
+    "geocoded_at": "2025-10-26T16:01:43.057Z"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "apartment_id": "apt_00de7cf05d59",
+  "address": "5684 Bay St, Emeryville, CA 94608",
+  "price": "$3,535 - $10,000/month",
+  "listing_url": "https://www.apartments.com/bay-house-emeryville-emeryville-ca/3x5d18e/",
+  "scraped_at": "2025-10-26T04:21:57.933Z",
+  "html_file": "apt_00de7cf05d59.html",
+  "html_size_bytes": 631726,
+  "coordinates": {
+    "lat": 37.83607,
+    "lon": -122.2919,
+    "place_name": "5684 Bay Street, Emeryville, California 94608, United States",
+    "geocoded_at": "2025-10-26T12:12:31.198Z"
+  }
+}

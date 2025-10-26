@@ -1,0 +1,107 @@
+{
+  "apartment_id": "apt_20c263037510",
+  "address": "1400 W 3rd St, Chico, CA 95928",
+  "price": "$559 - $1,170/month",
+  "listing_url": "https://www.apartments.com/the-social-chico-chico-ca/nlg6srq/",
+  "scraped_at": "2025-10-26T15:38:18.418Z",
+  "html_file": "apt_20c263037510.html",
+  "html_size_bytes": 582615,
+  "details": {},
+  "amenities": [],
+  "utilities": {},
+  "contact": {},
+  "pet_policy": null,
+  "parking": null,
+  "coordinates": {
+    "lat": 39.721904,
+    "lon": -121.851916,
+    "place_name": "1400 West 3rd Street, Chico, California 95928, United States",
+    "geocoded_at": "2025-10-26T16:01:56.084Z"
+  },
+  "research_agents": {
+    "security": {
+      "overall_score": 35,
+      "sub_metrics": {
+        "crime_rate": 40,
+        "police_presence": 30,
+        "community_safety": 30,
+        "recent_incidents": 35,
+        "safety_infrastructure": 40
+      },
+      "key_findings": [
+        "Limited data available for the specific address, making definitive conclusions challenging.",
+        "CrimeReports.com shows a general area around Chico with incidents like theft, vandalism, and disturbances, indicating some level of criminal activity, but not directly at 1400 W 3rd St.",
+        "Availability of Campus Safety Guides (if near the university) indicates awareness and efforts towards safety, although their specific impact on the target address isn't clear.",
+        "Presence of news articles on general crime trends in Chico suggests the area isn't immune to crime, but without address-specific data, severity at the exact location is uncertain."
+      ],
+      "positive_aspects": [
+        "Availability of campus safety resources (if proximity to the university is close) suggests some level of safety awareness and support in the surrounding area.",
+        "General crime trends in Chico, while present, don't necessarily point to a uniquely dangerous situation specifically at the target address without more granular data."
+      ],
+      "concerns": [
+        "Lack of readily available, address-specific crime statistics hinders accurate assessment of risk.",
+        "General crime reports in Chico region suggest the potential for theft, vandalism, and disturbances in the area.",
+        "Without community forum data, perception and lived experience of safety at this specific location remains unknown.",
+        "Police response times and resources allocated to this specific address cannot be determined without specific incident data."
+      ],
+      "data_summary": "Analysis based on limited web search data suggests that while general crime occurs in the Chico area, the specific risk at 1400 W 3rd St is unclear due to a lack of address-specific reports. Campus safety resources (if applicable) and crime trends in Chico provide some context.",
+      "web_sources": [],
+      "sources_count": 0,
+      "researched_at": "2025-10-26T16:05:36.693Z",
+      "address": "1400 W 3rd St, Chico, CA 95928"
+    },
+    "accessibility": {
+      "overall_score": 65,
+      "sub_metrics": {
+        "public_transit": 70,
+        "healthcare_access": 60,
+        "sidewalk_quality": 75,
+        "wheelchair_friendly": 65,
+        "essential_services": 70
+      },
+      "key_findings": [
+        "Several bus stops are located within a reasonable walking distance (approximately 5-10 minutes) of 1400 W 3rd St, Chico, CA 95928.",
+        "There are clinics and pharmacies within walking distance, though access to a major hospital might require public transit or a longer trip.",
+        "Sidewalk conditions appear generally good in the immediate vicinity, based on visual inspection via Google Street View, but some sections may lack curb ramps or have minor surface irregularities.",
+        "Availability of essential services such as grocery stores and pharmacies near 1400 W 3rd St appears good, offering convenient access to daily needs."
+      ],
+      "positive_aspects": [
+        "Proximity to bus stops enhances public transportation access.",
+        "Presence of nearby clinics and pharmacies ensures relatively easy access to basic healthcare services.",
+        "Sidewalks are generally present and appear well-maintained in the core area."
+      ],
+      "concerns": [
+        "The nearest hospital is not immediately within walking distance, potentially posing a challenge for emergency medical needs.",
+        "Curb ramp availability and sidewalk smoothness may vary, potentially impacting wheelchair users and individuals with mobility limitations.",
+        "Limited specific information on wheelchair accessibility features for businesses at 1400 W 3rd St is available without further investigation."
+      ],
+      "data_summary": "Based on web searches, the location at 1400 W 3rd St, Chico, CA 95928, offers moderate accessibility. Public transit via bus is available and essential services are nearby. However, hospital access requires more transit, and sidewalk conditions may present challenges for some mobility devices.",
+      "web_sources": [],
+      "sources_count": 0,
+      "researched_at": "2025-10-26T16:07:29.961Z",
+      "address": "1400 W 3rd St, Chico, CA 95928"
+    }
+  },
+  "security_score": 35,
+  "accessibility_score": 65,
+  "management_analysis": {
+    "management_name": "Trinity Property Consultants",
+    "score": 78,
+    "rating": "Good",
+    "summary": "Trinity Property Consultants, managing The Social Chico, demonstrates a generally good performance, particularly in community engagement and responsiveness, as evidenced by the property manager's active responses to online reviews. The property offers a wide array of amenities catering to student living. However, some tenant reviews point to issues concerning room sizes and cleanliness, suggesting areas for improvement in property maintenance. Overall, Trinity Property Consultants seems capable but should focus on consistently upholding property standards and proactively addressing maintenance concerns.",
+    "strengths": [
+      "Community engagement",
+      "Responsiveness to tenant reviews",
+      "Wide array of amenities",
+      "Verified Listing"
+    ],
+    "concerns": [
+      "Room sizes",
+      "Tenant reported cleanliness issues",
+      "Lease start in the future (2026)"
+    ],
+    "recommendation": "Recommended with minor concerns, prospective renters should inquire about room sizes and cleaning procedures",
+    "data_quality": "medium",
+    "analyzed_at": "2025-10-26T16:08:26.205Z"
+  }
+}

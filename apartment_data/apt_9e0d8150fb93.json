@@ -1,0 +1,21 @@
+{
+  "apartment_id": "apt_9e0d8150fb93",
+  "address": "1001 W Sacramento Ave, Chico, CA 95926",
+  "price": "$750 - $1,599/month",
+  "listing_url": "https://www.apartments.com/summer-village-apartments-chico-ca/dlh6exk/",
+  "scraped_at": "2025-10-26T15:38:18.213Z",
+  "html_file": "apt_9e0d8150fb93.html",
+  "html_size_bytes": 264956,
+  "details": {},
+  "amenities": [],
+  "utilities": {},
+  "contact": {},
+  "pet_policy": null,
+  "parking": null,
+  "coordinates": {
+    "lat": 39.73101,
+    "lon": -121.857072,
+    "place_name": "1001 West Sacramento Avenue, Chico, California 95926, United States",
+    "geocoded_at": "2025-10-26T16:01:55.403Z"
+  }
+}

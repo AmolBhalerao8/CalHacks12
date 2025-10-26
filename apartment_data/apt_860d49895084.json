@@ -1,0 +1,119 @@
+{
+  "apartment_id": "apt_860d49895084",
+  "address": "2201 Dwight Way, Berkeley, CA 94704",
+  "price": "$1,038 - $1,975/month",
+  "listing_url": "https://www.apartments.com/found-study-southside-berkeley-berkeley-ca/33t7e5d/",
+  "scraped_at": "2025-10-26T04:10:18.636Z",
+  "html_file": "apt_860d49895084.html",
+  "html_size_bytes": 287939,
+  "details": {
+    "bedrooms": null,
+    "bathrooms": null,
+    "square_feet": null,
+    "deposit": null,
+    "lease_length": "12 months",
+    "available_date": "2026-08-15"
+  },
+  "amenities": [
+    "Fitness Center",
+    "Laundry Facilities",
+    "Furnished Units Available",
+    "Recycling",
+    "Lounge",
+    "Bicycle Storage",
+    "Study Lounge",
+    "Community Gardens",
+    "Full Kitchen",
+    "Rooftop Patios",
+    "High Speed Internet Access",
+    "Wi-Fi",
+    "Heating",
+    "Stainless Steel Appliances",
+    "Kitchen",
+    "Quartz Countertops",
+    "Furnished",
+    "Patio",
+    "Deck"
+  ],
+  "utilities": {
+    "water": "tenant pays",
+    "electricity": "tenant pays",
+    "internet": null,
+    "gas": null
+  },
+  "contact": {
+    "phone": "(341) 999-3385",
+    "email": null,
+    "office_hours": "Monday - Friday, 10am - 5pm"
+  },
+  "pet_policy": "No pets",
+  "parking": null,
+  "coordinates": {
+    "lat": 37.864687,
+    "lon": -122.265024,
+    "place_name": "2201 Dwight Way, Berkeley, California 94704, United States",
+    "geocoded_at": "2025-10-26T12:12:10.039Z"
+  },
+  "research_agents": {
+    "security": {
+      "overall_score": 45,
+      "sub_metrics": {
+        "crime_rate": 50,
+        "police_presence": 40,
+        "community_safety": 40,
+        "recent_incidents": 50,
+        "safety_infrastructure": 45
+      },
+      "key_findings": [
+        "Limited data available on crime statistics specifically for 2201 Dwight Way, Berkeley, CA 94704.",
+        "General Berkeley crime data suggests property crime is a concern.",
+        "Community forums highlight concerns about safety, particularly related to theft and transient activity in the Southside neighborhood, which includes Dwight Way.",
+        "Police presence data is sparse, making assessment difficult."
+      ],
+      "positive_aspects": [
+        "Berkeley has active community safety initiatives."
+      ],
+      "concerns": [
+        "Lack of street-specific crime data makes it hard to provide a granular assessment.",
+        "Community reports mention incidents of theft and safety concerns related to transient populations in the Dwight Way area."
+      ],
+      "data_summary": "Analysis is based on limited available data. General crime statistics for Berkeley and community feedback suggest property crime and transient-related issues may be a concern near 2201 Dwight Way. Further investigation with more specific crime data would be beneficial.",
+      "web_sources": [],
+      "sources_count": 0,
+      "researched_at": "2025-10-26T13:27:19.950Z",
+      "address": "2201 Dwight Way, Berkeley, CA 94704"
+    },
+    "accessibility": {
+      "overall_score": 75,
+      "sub_metrics": {
+        "public_transit": 85,
+        "healthcare_access": 70,
+        "sidewalk_quality": 75,
+        "wheelchair_friendly": 70,
+        "essential_services": 80
+      },
+      "key_findings": [
+        "Multiple bus stops are located within a short walking distance of 2201 Dwight Way, Berkeley.",
+        "Sutter Health Alta Bates Summit Medical Center is accessible within a reasonable driving or public transit distance.",
+        "Pharmacies and grocery stores are present within a walkable distance enhancing accessibility to essential services.",
+        "Sidewalk conditions appear generally good but may have some uneven patches based on general Berkeley area reviews.",
+        "Limited specific wheelchair accessibility information is available for 2201 Dwight Way itself, suggesting potential need for further investigation."
+      ],
+      "positive_aspects": [
+        "Good public transportation access with nearby bus stops.",
+        "Presence of essential services such as groceries and pharmacies within walking distance."
+      ],
+      "concerns": [
+        "Lack of specific wheelchair accessibility details for the building at 2201 Dwight Way.",
+        "General sidewalk conditions in Berkeley may have some unevenness posing challenges to mobility devices."
+      ],
+      "data_summary": "Based on web searches, the area around 2201 Dwight Way, Berkeley, offers relatively good accessibility in terms of public transport, essential services, and healthcare. However, specific wheelchair accessibility details for the address itself are limited, and potential sidewalk unevenness in the area should be considered.",
+      "web_sources": [],
+      "sources_count": 0,
+      "researched_at": "2025-10-26T13:30:27.489Z",
+      "address": "2201 Dwight Way, Berkeley, CA 94704"
+    }
+  },
+  "security_score": 45,
+  "accessibility_score": 75
+}

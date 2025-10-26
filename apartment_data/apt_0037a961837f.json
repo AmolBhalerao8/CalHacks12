@@ -1,0 +1,21 @@
+{
+  "apartment_id": "apt_0037a961837f",
+  "address": "2785 El Paso Way, Chico, CA 95973",
+  "price": "$1,860 - $2,295/month",
+  "listing_url": "https://www.apartments.com/aspen-creek-chico-ca/qd3jrfz/",
+  "scraped_at": "2025-10-26T15:38:17.608Z",
+  "html_file": "apt_0037a961837f.html",
+  "html_size_bytes": 331962,
+  "details": {},
+  "amenities": [],
+  "utilities": {},
+  "contact": {},
+  "pet_policy": null,
+  "parking": null,
+  "coordinates": {
+    "lat": 39.766676,
+    "lon": -121.855384,
+    "place_name": "2785 El Paso Way, Chico, California 95973, United States",
+    "geocoded_at": "2025-10-26T16:01:53.367Z"
+  }
+}
